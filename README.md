@@ -13,6 +13,7 @@
 | [`wetype/xime.custom.yaml`](wetype/xime.custom.yaml) | 微信输入法 | 26 键、九键、数字面板、通用符号；亮/暗双套配色 | 微信绿 `#07C160` |
 | [`sougou/xime.custom.yaml`](sougou/xime.custom.yaml) | 搜狗输入法 | 26 键、九键、数字面板、通用符号；亮色按截图实测 | 搜狗橙 `#FB6D12` / 搜狗蓝 `#007AFD`（两套主题） |
 | [`gboard/xime.custom.yaml`](gboard/xime.custom.yaml) | Gboard | 26 键、九键、？123 面板；几何按实机截图换算（圆角 6dp / 横缝 6.5dp / 竖缝 11.5dp、无阴影）；按键级外观把 `?123` 与换行做成圆键、换行用 `background: accent` 跟随主题强调色、字母键保留 Xime 的上滑/下滑；7 套 Gboard 主题（色值取自 APK 配色表） | 薄荷绿 `#4DB6AC` |
+| [`colorful/xime.custom.yaml`](colorful/xime.custom.yaml) | 彩色斜向彩虹 | 26 键中英文、九键、笔画、手写、数字与常用符号面板；十种颜色沿斜向色带铺开（`q-a-z`、`w-s-x`、`e-d-c` …），亮暗两套配色与配套文字色 | 珊瑚红 `#FF8A80` → 玫红 `#F48FB1` |
 | [`fcitx5/xime.custom.yaml`](fcitx5/xime.custom.yaml) | Fcitx5 for Android | 26 键（alt = 1-0 / `@*+-=/ #()` / `':"?!~\`）、5 列数字小键盘；圆角 4dp / 横缝 6dp / 竖缝 14dp、无阴影；6 套主题（来自 0.1.3 的 ThemePreset.kt） | Pixel 蓝 `#4285F4` |
 | [`comma_period/xime.custom.yaml`](comma_period/xime.custom.yaml) | 逗号 / 句号分列 | 26 键；控制行改为 `?123 ， 空格 。 地球 回车`，逗号在空格左、句号在空格右（中英各一套） | 内置主题 |
 | [`number_rows/xime.custom.yaml`](number_rows/xime.custom.yaml) | 顶部数字行 | 26 键；5 行布局，最上面多一行 1-0，点按上屏、长按出符号 | 内置主题 |
@@ -53,6 +54,19 @@ scheme 自带 `_dark` 字段、会跟随系统切换，所以这里把两对合�
   <tr>
     <td align="center"><img src="gboard/images/2.jpg" width="240"><br><sub>数字面板</sub></td>
     <td align="center"><img src="gboard/images/3.jpg" width="240"><br><sub>26 键（英文）</sub></td>
+  </tr>
+</table>
+
+### Colorful 布局实机截图
+
+（真机 1272×2800。同一套十色色带在亮色是柔和马卡龙色，在暗色是对比更深的宝石色；文字色也成对配置，避免浅底白字或暗底黑字）
+
+<table>
+  <tr>
+    <td align="center"><img src="colorful/images/full-light.png" width="240"><br><sub>26 键 · 亮色 · 斜向彩虹</sub></td>
+    <td align="center"><img src="colorful/images/full-dark.png" width="240"><br><sub>26 键 · 暗色 · 斜向彩虹</sub></td>
+    <td align="center"><img src="colorful/images/t9-dark.png" width="240"><br><sub>九键（T9）· 暗色</sub></td>
+    <td align="center"><img src="colorful/images/symbols-dark.png" width="240"><br><sub>常用符号面板 · 暗色</sub></td>
   </tr>
 </table>
 
