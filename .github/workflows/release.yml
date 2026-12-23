@@ -2,7 +2,7 @@ name: Release YAML Configs
 
 # 两种触发方式：
 #   1) workflow_dispatch   手动运行，tag 留空就用当天日期（YYYY.MM.DD）
-#   2) release: published  在网页上手动创建 Release 时，把 zip 传上去
+#   2) release: published  在网页上手动创建 Release 时，把布局包（.xly）传上去
 # 不再有定时触发：什么时候发由你决定。
 on:
   release:
@@ -84,14 +84,16 @@ jobs:
           mkdir -p dist
           packaged=0
 
-          # 每个包含 YAML 配置的目录产出两份附件：
-          #   <目录名>.zip  —— 根级打包（不能带 gboard/ 这样的顶层目录壳，
-          #                    客户端只认 zip 根目录的 xime.custom.yaml）
-          #   <目录名>.yaml —— 单文件形态，布局商店直接按纯文本布局安装
+          # 布局支持两种格式，按目录内容自动选择：
+          #   <目录名>.xly  —— 带资源（sounds/themes/fonts）的布局包：zip 容器，
+          #                    根级放 xime.custom.yaml 与资源目录，客户端导入时解压到 rime/
+          #                    （不能带 gboard/ 这样的顶层目录壳）
+          #   <目录名>.yaml —— 纯配置文件布局：直接导出 xime.custom.yaml 单文件
+          # 目录里的 images/ 等预览素材不会打进包里。
           for dir in */; do
             dir="${dir%/}"
             [[ "$dir" == .* ]] && continue
-            # dist/ 是本步骤刚建的输出目录，不能当成布局目录再打包（会产出 dist.zip）
+            # dist/ 是本步骤刚建的输出目录，不能当成布局目录再打包
             [[ "$dir" == "dist" ]] && continue
 
             mapfile -t names < <(find "$dir" -maxdepth 1 -type f \( -name '*.yaml' -o -name '*.yml' \) -printf '%f\n' | sort)
@@ -100,12 +102,26 @@ jobs:
               continue
             fi
 
-            ( cd "$dir" && zip -q -X "$dist/${dir}.zip" "${names[@]}" )
-            echo "已打包 dist/${dir}.zip（${#names[@]} 个文件，根级无目录壳）"
+            resources=()
+            for res in sounds themes fonts; do
+              if [ -d "$dir/$res" ]; then
+                resources+=("$res")
+              fi
+            done
 
-            if [ -f "$dir/xime.custom.yaml" ]; then
+            if [ "${#resources[@]}" -gt 0 ]; then
+              ( cd "$dir" && zip -q -X "$dist/${dir}.xly" "${names[@]}" )
+              for res in "${resources[@]}"; do
+                ( cd "$dir" && zip -q -r -X "$dist/${dir}.xly" "$res" )
+                echo "已附带 $dir/$res 资源"
+              done
+              echo "已打包 dist/${dir}.xly（${#names[@]} 个配置 + ${resources[*]}）"
+            elif [ -f "$dir/xime.custom.yaml" ]; then
               cp "$dir/xime.custom.yaml" "dist/${dir}.yaml"
               echo "已导出 dist/${dir}.yaml（单文件布局）"
+            else
+              echo "::warning::跳过 $dir：有 YAML 但没有 xime.custom.yaml"
+              continue
             fi
             packaged=1
           done
@@ -123,7 +139,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            dist/*.zip
+            dist/*.xly
             dist/*.yaml
           fail_on_unmatched_files: true
           overwrite_files: true
@@ -136,7 +152,7 @@ jobs:
           tag_name: ${{ steps.meta.outputs.tag }}
           name: ${{ steps.meta.outputs.tag }}
           files: |
-            dist/*.zip
+            dist/*.xly
             dist/*.yaml
           fail_on_unmatched_files: true
           # 同一个 tag 重复跑时覆盖同名附件，不会撞 422

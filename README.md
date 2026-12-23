@@ -21,6 +21,7 @@
 | [`flypy/xime.custom.yaml`](flypy/xime.custom.yaml) | 小鹤双拼助记 | 26 键 compact；下滑直接显示小鹤韵母（iu / ei / …） | 内置主题 |
 | [`msdouble/xime.custom.yaml`](msdouble/xime.custom.yaml) | 第二行加「；」 | 26 键；第二行 10 键（多一个「；」），下滑显示五笔字根 | 薰衣草紫 `#8F73E2` |
 | [`wubi_compact/xime.custom.yaml`](wubi_compact/xime.custom.yaml) | 五笔紧凑 | 26 键 compact；下滑显示五笔字根，键帽留白更紧 | 内置主题 |
+| [`piano/xime.custom.yaml`](piano/xime.custom.yaml) | 钢琴键盘 | 26 键中英文、九键、数字/常用符号面板、笔画、手写；26 个字母键按 C4–C#6 半音阶配钢琴音（白键象牙白、黑键深色），功能键低八度 C3–B3；附 `sounds/piano/` 33 个 OGG（随布局包安装到 `rime/sounds/piano/`）；浅色浅枫木、深色深胡桃木双套配色，不透明窄缝小圆角实体键帽 | 暖金 `#C79A5B` |
 
 每份配置都只写「和内置 `xime.yaml` 不一样的部分」，没写的字段自动回退内置值。
 
@@ -54,6 +55,20 @@ scheme 自带 `_dark` 字段、会跟随系统切换，所以这里把两对合�
   <tr>
     <td align="center"><img src="gboard/images/2.jpg" width="240"><br><sub>数字面板</sub></td>
     <td align="center"><img src="gboard/images/3.jpg" width="240"><br><sub>26 键（英文）</sub></td>
+  </tr>
+</table>
+
+
+### Piano 布局实机截图
+
+（真机 1080×2412；浅色浅枫木底板 / 深色深胡桃木底板，字母键按半音阶白键象牙白、升号黑键深色）
+
+<table>
+  <tr>
+    <td align="center"><img src="piano/images/full-light.png" width="240"><br><sub>26 键 · 浅色 · 钢琴</sub></td>
+    <td align="center"><img src="piano/images/full-dark.png" width="240"><br><sub>26 键 · 深色 · 钢琴</sub></td>
+    <td align="center"><img src="piano/images/t9-light.png" width="240"><br><sub>九键（T9）· 浅色 · 黑白交替</sub></td>
+    <td align="center"><img src="piano/images/number-light.png" width="240"><br><sub>数字面板 · 浅色 · 黑白交替</sub></td>
   </tr>
 </table>
 
@@ -95,12 +110,18 @@ fcitx5 的 11 套内置主题里，`TransparentLight/Dark` 没有收录：它们
 
 ## 发布
 
-[`release.yml`](.github/workflows/release.yml) 会把每个包含 YAML 的目录分别打成 `dist/<目录名>.zip`，再作为 Release 附件上传。两种触发，没有定时任务：
+布局支持两种格式，[`release.yml`](.github/workflows/release.yml) 会按目录内容自动打包到 `dist/`：
+
+- **纯配置文件**（目录里只有 `xime.custom.yaml`）→ 导出 `dist/<目录名>.yaml`
+- **带资源的布局**（目录下有 `sounds/`、`themes/`、`fonts/` 等资源）→ 打成 `dist/<目录名>.xly`（zip 容器，专用后缀与方案包 `.zip/.tar.gz` 区分；根级 `xime.custom.yaml` + 资源目录，导入时解压到 `rime/`）
+- `images/` 等预览素材不会打进布局包
+
+两种格式都会作为 Release 附件上传。两种触发，没有定时任务：
 
 | 触发 | 行为 |
 |---|---|
 | 手动运行（Actions → Run workflow） | tag 留空 = 当天日期 `YYYY.MM.DD`（如 `2026.11.07`，不带 `v` 前缀），也可以填任意 tag；同一天重复运行会覆盖同名附件 |
-| 网页上手动创建 Release | 沿用原行为：只把 zip 传上去，不改你写的标题和说明 |
+| 网页上手动创建 Release | 沿用原行为：只把 `.yaml` / `.xly` 附件传上去，不改你写的标题和说明 |
 
 几点细节：
 
