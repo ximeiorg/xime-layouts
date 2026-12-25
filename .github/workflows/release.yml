@@ -87,7 +87,7 @@ jobs:
           # 统一打成布局包：<目录名>.xly —— zip 容器，专用后缀与方案包 .zip/.tar.gz 区分；
           #   根级放 xime.custom.yaml，带 sounds/themes/fonts 资源时一并附上，
           #   客户端导入时解压到 rime/（不能带 gboard/ 这样的顶层目录壳）
-          # 目录里的 images/ 等预览素材不会打进包里。
+          # 目录里的 screenshots/ 等预览素材不会打进包里。
           for dir in */; do
             dir="${dir%/}"
             [[ "$dir" == .* ]] && continue
