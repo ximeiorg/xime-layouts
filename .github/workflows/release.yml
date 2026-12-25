@@ -84,11 +84,9 @@ jobs:
           mkdir -p dist
           packaged=0
 
-          # 布局支持两种格式，按目录内容自动选择：
-          #   <目录名>.xly  —— 带资源（sounds/themes/fonts）的布局包：zip 容器，
-          #                    根级放 xime.custom.yaml 与资源目录，客户端导入时解压到 rime/
-          #                    （不能带 gboard/ 这样的顶层目录壳）
-          #   <目录名>.yaml —— 纯配置文件布局：直接导出 xime.custom.yaml 单文件
+          # 统一打成布局包：<目录名>.xly —— zip 容器，专用后缀与方案包 .zip/.tar.gz 区分；
+          #   根级放 xime.custom.yaml，带 sounds/themes/fonts 资源时一并附上，
+          #   客户端导入时解压到 rime/（不能带 gboard/ 这样的顶层目录壳）
           # 目录里的 images/ 等预览素材不会打进包里。
           for dir in */; do
             dir="${dir%/}"
@@ -109,19 +107,15 @@ jobs:
               fi
             done
 
+            ( cd "$dir" && zip -q -X "$dist/${dir}.xly" "${names[@]}" )
             if [ "${#resources[@]}" -gt 0 ]; then
-              ( cd "$dir" && zip -q -X "$dist/${dir}.xly" "${names[@]}" )
               for res in "${resources[@]}"; do
                 ( cd "$dir" && zip -q -r -X "$dist/${dir}.xly" "$res" )
                 echo "已附带 $dir/$res 资源"
               done
               echo "已打包 dist/${dir}.xly（${#names[@]} 个配置 + ${resources[*]}）"
-            elif [ -f "$dir/xime.custom.yaml" ]; then
-              cp "$dir/xime.custom.yaml" "dist/${dir}.yaml"
-              echo "已导出 dist/${dir}.yaml（单文件布局）"
             else
-              echo "::warning::跳过 $dir：有 YAML 但没有 xime.custom.yaml"
-              continue
+              echo "已打包 dist/${dir}.xly（${#names[@]} 个配置）"
             fi
             packaged=1
           done
@@ -140,7 +134,6 @@ jobs:
         with:
           files: |
             dist/*.xly
-            dist/*.yaml
           fail_on_unmatched_files: true
           overwrite_files: true
 
@@ -153,7 +146,6 @@ jobs:
           name: ${{ steps.meta.outputs.tag }}
           files: |
             dist/*.xly
-            dist/*.yaml
           fail_on_unmatched_files: true
           # 同一个 tag 重复跑时覆盖同名附件，不会撞 422
           overwrite_files: true

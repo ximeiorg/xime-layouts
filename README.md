@@ -110,18 +110,15 @@ fcitx5 的 11 套内置主题里，`TransparentLight/Dark` 没有收录：它们
 
 ## 发布
 
-布局支持两种格式，[`release.yml`](.github/workflows/release.yml) 会按目录内容自动打包到 `dist/`：
+所有布局统一打成 `dist/<目录名>.xly`（zip 容器，专用后缀与方案包 `.zip/.tar.gz` 区分；根级放 `xime.custom.yaml`，带 `sounds/`、`themes/`、`fonts/` 资源时一并附上，导入时解压到 `rime/`）。
+`images/` 等预览素材不会打进布局包。
 
-- **纯配置文件**（目录里只有 `xime.custom.yaml`）→ 导出 `dist/<目录名>.yaml`
-- **带资源的布局**（目录下有 `sounds/`、`themes/`、`fonts/` 等资源）→ 打成 `dist/<目录名>.xly`（zip 容器，专用后缀与方案包 `.zip/.tar.gz` 区分；根级 `xime.custom.yaml` + 资源目录，导入时解压到 `rime/`）
-- `images/` 等预览素材不会打进布局包
-
-两种格式都会作为 Release 附件上传。两种触发，没有定时任务：
+所有 `.xly` 都会作为 Release 附件上传。两种触发，没有定时任务：
 
 | 触发 | 行为 |
 |---|---|
 | 手动运行（Actions → Run workflow） | tag 留空 = 当天日期 `YYYY.MM.DD`（如 `2026.11.07`，不带 `v` 前缀），也可以填任意 tag；同一天重复运行会覆盖同名附件 |
-| 网页上手动创建 Release | 沿用原行为：只把 `.yaml` / `.xly` 附件传上去，不改你写的标题和说明 |
+| 网页上手动创建 Release | 沿用原行为：只把 `.xly` 附件传上去，不改你写的标题和说明 |
 
 几点细节：
 
