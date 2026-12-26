@@ -115,10 +115,14 @@ keyboard:
       enter: { background: 0xC93B12, background_dark: 0xFF7A3D, text_color: 0xFFF6E2, text_color_dark: 0x171512 }
   qwerty_tablet:
     keys:
+      comma: { width: 0.8, tap: { label: "，", value: "," } }
+      period: { width: 0.8, tap: { label: "。", value: "." } }
       mode_change: { background: 0xC93B12, background_dark: 0xFF7A3D, text_color: 0xFFF6E2, text_color_dark: 0x171512 }
       enter: { background: 0xC93B12, background_dark: 0xFF7A3D, text_color: 0xFFF6E2, text_color_dark: 0x171512 }
   qwerty_en_tablet:
     keys:
+      comma: { width: 0.8, tap: { label: ",", value: "," } }
+      period: { width: 0.8, tap: { label: ".", value: "." } }
       mode_change: { background: 0xC93B12, background_dark: 0xFF7A3D, text_color: 0xFFF6E2, text_color_dark: 0x171512 }
       enter: { background: 0xC93B12, background_dark: 0xFF7A3D, text_color: 0xFFF6E2, text_color_dark: 0x171512 }
   number:
@@ -134,5 +138,11 @@ keyboard:
     keys:
       enter: { background: 0xC93B12, background_dark: 0xFF7A3D, text_color: 0xFFF6E2, text_color_dark: 0x171512 }
   handwriting:
+    keys:
+      enter: { background: 0xC93B12, background_dark: 0xFF7A3D, text_color: 0xFFF6E2, text_color_dark: 0x171512 }
+  number_tablet:
+    keys:
+      enter: { background: 0xC93B12, background_dark: 0xFF7A3D, text_color: 0xFFF6E2, text_color_dark: 0x171512 }
+  common_symbols_tablet:
     keys:
       enter: { background: 0xC93B12, background_dark: 0xFF7A3D, text_color: 0xFFF6E2, text_color_dark: 0x171512 }

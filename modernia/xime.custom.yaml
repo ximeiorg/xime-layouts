@@ -121,3 +121,9 @@ keyboard:
   handwriting:
     keys:
       enter: { background: 0x0F5B4F, background_dark: 0xC8A45D, text_color: 0xF2D9A4, text_color_dark: 0x0B1A16 }
+  number_tablet:
+    keys:
+      enter: { background: 0x0F5B4F, background_dark: 0xC8A45D, text_color: 0xF2D9A4, text_color_dark: 0x0B1A16 }
+  common_symbols_tablet:
+    keys:
+      enter: { background: 0x0F5B4F, background_dark: 0xC8A45D, text_color: 0xF2D9A4, text_color_dark: 0x0B1A16 }

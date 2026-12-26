@@ -16,6 +16,8 @@
 | [`christmas`](christmas/xime.custom.yaml) | 圣诞颂 · 圣诞红 / 奶油白 |
 | [`pixel`](pixel/xime.custom.yaml) | 像素街机 · 像素字体与图标 |
 | [`newyear`](newyear/xime.custom.yaml) | 元旦 2027 · 红金新年主题 |
+| [`goat`](goat/xime.custom.yaml) | 羊年新春 · 农历丁未羊年主题 · 默认红色（朱砂红/羊毛纹/萌羊立绘），内置「青草羊年」配色可选 |
+| [`snow`](snow/xime.custom.yaml) | 初雪 · 冬天下雪主题 · 上沿自然积雪 + 屋檐式积雪键帽（普通键 / 功能键两套不同雪形），亮暗双套，默认四菱形标识雪帽 Logo |
 | [`stitch`](stitch/xime.custom.yaml) | 十字绣 · 亚麻绣布 |
 | [`frizon`](frizon/xime.custom.yaml) | FRIZON · 几何科技 |
 | [`versa`](versa/xime.custom.yaml) | VERSA · 黄黑复古工业 |
@@ -38,38 +40,40 @@
 
 <table>
   <tr>
+    <td><img src="goat/cover.jpg" width="220"></td>
     <td><img src="newyear/cover.jpg" width="220"></td>
     <td><img src="pixel/cover.jpg" width="220"></td>
     <td><img src="modernia/cover.jpg" width="220"></td>
-    <td><img src="wind/cover.jpg" width="220"></td>
   </tr>
   <tr>
+    <td><img src="wind/cover.jpg" width="220"></td>
     <td><img src="stitch/cover.jpg" width="220"></td>
     <td><img src="frizon/cover.jpg" width="220"></td>
     <td><img src="versa/cover.jpg" width="220"></td>
-    <td><img src="colorful/cover.jpg" width="220"></td>
   </tr>
   <tr>
+    <td><img src="colorful/cover.jpg" width="220"></td>
     <td><img src="christmas/cover.jpg" width="220"></td>
     <td><img src="piano/cover.jpg" width="220"></td>
     <td><img src="wetype/cover.jpg" width="220"></td>
-    <td><img src="sougou/cover.jpg" width="220"></td>
   </tr>
   <tr>
+    <td><img src="sougou/cover.jpg" width="220"></td>
     <td><img src="gboard/cover.jpg" width="220"></td>
     <td><img src="adcd/cover.jpg" width="220"></td>
     <td><img src="comma_period/cover.jpg" width="220"></td>
-    <td><img src="flypy/cover.jpg" width="220"></td>
   </tr>
   <tr>
+    <td><img src="flypy/cover.jpg" width="220"></td>
     <td><img src="msdouble/cover.jpg" width="220"></td>
     <td><img src="no_bubble/cover.jpg" width="220"></td>
     <td><img src="number_rows/cover.jpg" width="220"></td>
-    <td><img src="wubi_compact/cover.jpg" width="220"></td>
   </tr>
   <tr>
+    <td><img src="wubi_compact/cover.jpg" width="220"></td>
     <td><img src="liquidglass/cover.jpg" width="220"></td>
     <td><img src="liquidglass-round/cover.jpg" width="220"></td>
+    <td><img src="snow/cover.jpg" width="220"></td>
   </tr>
 </table>
 
@@ -106,44 +110,48 @@
 
 <table>
   <tr>
+    <td align="center"><img src="goat/screenshots/0.jpg" width="220"><br><sub>羊年新春</sub></td>
     <td align="center"><img src="newyear/screenshots/0.jpg" width="220"><br><sub>元旦 2027</sub></td>
     <td align="center"><img src="pixel/screenshots/0.jpg" width="220"><br><sub>像素街机</sub></td>
     <td align="center"><img src="modernia/screenshots/0.jpg" width="220"><br><sub>翡翠摩登</sub></td>
-    <td align="center"><img src="wind/screenshots/0.jpg" width="220"><br><sub>清风</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="wind/screenshots/0.jpg" width="220"><br><sub>清风</sub></td>
     <td align="center"><img src="stitch/screenshots/0.jpg" width="220"><br><sub>十字绣</sub></td>
     <td align="center"><img src="frizon/screenshots/0.jpg" width="220"><br><sub>FRIZON</sub></td>
     <td align="center"><img src="versa/screenshots/0.jpg" width="220"><br><sub>VERSA</sub></td>
-    <td align="center"><img src="colorful/screenshots/full-light.png" width="220"><br><sub>彩色斜向彩虹</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="colorful/screenshots/full-light.png" width="220"><br><sub>彩色斜向彩虹</sub></td>
     <td align="center"><img src="christmas/screenshots/0.jpg" width="220"><br><sub>圣诞颂</sub></td>
     <td align="center"><img src="piano/screenshots/full-light.png" width="220"><br><sub>钢琴键盘</sub></td>
     <td align="center"><img src="wetype/screenshots/0.jpg" width="220"><br><sub>微信输入法</sub></td>
-    <td align="center"><img src="sougou/screenshots/0.jpg" width="220"><br><sub>搜狗输入法</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="sougou/screenshots/0.jpg" width="220"><br><sub>搜狗输入法</sub></td>
     <td align="center"><img src="gboard/screenshots/0.jpg" width="220"><br><sub>Gboard</sub></td>
     <td align="center"><img src="adcd/screenshots/0.jpg" width="220"><br><sub>字母顺序布局</sub></td>
     <td align="center"><img src="comma_period/screenshots/0.jpg" width="220"><br><sub>逗号 / 句号分列</sub></td>
-    <td align="center"><img src="flypy/screenshots/0.jpg" width="220"><br><sub>小鹤双拼助记</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="flypy/screenshots/0.jpg" width="220"><br><sub>小鹤双拼助记</sub></td>
     <td align="center"><img src="msdouble/screenshots/0.jpg" width="220"><br><sub>第二行加「；」</sub></td>
     <td align="center"><img src="no_bubble/screenshots/0.jpg" width="220"><br><sub>无气泡</sub></td>
     <td align="center"><img src="number_rows/screenshots/number_rows.jpg" width="220"><br><sub>顶部数字行</sub></td>
-    <td align="center"><img src="wubi_compact/screenshots/0.jpg" width="220"><br><sub>五笔紧凑</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="wubi_compact/screenshots/0.jpg" width="220"><br><sub>五笔紧凑</sub></td>
     <td align="center"><img src="liquidglass/screenshots/0.png" width="220"><br><sub>液态玻璃</sub></td>
     <td align="center"><img src="liquidglass-round/screenshots/0.png" width="220"><br><sub>液态玻璃（大圆角）</sub></td>
+    <td align="center"><img src="snow/screenshots/0.jpg" width="220"><br><sub>初雪</sub></td>
   </tr>
 </table>
 
 ## 安装
 
 在 Xime「设置 → 扩展商店」中下载布局，再到「设置 → 扩展 → 布局管理」中应用。
+
+所有布局均已适配平板设备档（`smallestWidth ≥ 600dp`）：26 键、数字面板与常用符号面板会自动套用 `*_tablet` 排布与主题配色/键帽样式，手机端保持原布局不变。
 
 ## 发布
 
