@@ -104,149 +104,46 @@
 
 ## 实机截图
 
-### Gboard 布局实机截图
-
 <table>
   <tr>
-    <td align="center"><img src="gboard/screenshots/0.jpg" width="240"><br><sub>26 键（中文，五笔拼音）</sub></td>
-    <td align="center"><img src="gboard/screenshots/1.jpg" width="240"><br><sub>？123 符号面板</sub></td>
+    <td align="center"><img src="newyear/screenshots/0.jpg" width="220"><br><sub>元旦 2027</sub></td>
+    <td align="center"><img src="pixel/screenshots/0.jpg" width="220"><br><sub>像素街机</sub></td>
+    <td align="center"><img src="modernia/screenshots/0.jpg" width="220"><br><sub>翡翠摩登</sub></td>
+    <td align="center"><img src="wind/screenshots/0.jpg" width="220"><br><sub>清风</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="gboard/screenshots/2.jpg" width="240"><br><sub>数字面板</sub></td>
-    <td align="center"><img src="gboard/screenshots/3.jpg" width="240"><br><sub>26 键（英文）</sub></td>
-  </tr>
-</table>
-
-### Piano 布局实机截图
-
-<table>
-  <tr>
-    <td align="center"><img src="piano/screenshots/full-light.png" width="240"><br><sub>26 键 · 浅色 · 钢琴</sub></td>
-    <td align="center"><img src="piano/screenshots/full-dark.png" width="240"><br><sub>26 键 · 深色 · 钢琴</sub></td>
-    <td align="center"><img src="piano/screenshots/t9-light.png" width="240"><br><sub>九键（T9）· 浅色 · 黑白交替</sub></td>
-    <td align="center"><img src="piano/screenshots/number-light.png" width="240"><br><sub>数字面板 · 浅色 · 黑白交替</sub></td>
-  </tr>
-</table>
-
-### Colorful 布局实机截图
-
-<table>
-  <tr>
-    <td align="center"><img src="colorful/screenshots/full-light.png" width="240"><br><sub>26 键 · 亮色 · 斜向彩虹</sub></td>
-    <td align="center"><img src="colorful/screenshots/full-dark.png" width="240"><br><sub>26 键 · 暗色 · 斜向彩虹</sub></td>
-    <td align="center"><img src="colorful/screenshots/t9-dark.png" width="240"><br><sub>九键（T9）· 暗色</sub></td>
-    <td align="center"><img src="colorful/screenshots/symbols-dark.png" width="240"><br><sub>常用符号面板 · 暗色</sub></td>
-  </tr>
-</table>
-
-### Christmas / Pixel 布局实机截图
-
-<table>
-  <tr>
-    <td align="center"><img src="christmas/screenshots/0.jpg" width="220"><br><sub>圣诞颂 · 亮色 · 26 键</sub></td>
-    <td align="center"><img src="pixel/screenshots/0.jpg" width="220"><br><sub>像素街机 · 26 键中文</sub></td>
-    <td align="center"><img src="pixel/screenshots/1.jpg" width="220"><br><sub>像素街机 · 26 键英文</sub></td>
+    <td align="center"><img src="stitch/screenshots/0.jpg" width="220"><br><sub>十字绣</sub></td>
+    <td align="center"><img src="frizon/screenshots/0.jpg" width="220"><br><sub>FRIZON</sub></td>
+    <td align="center"><img src="versa/screenshots/0.jpg" width="220"><br><sub>VERSA</sub></td>
+    <td align="center"><img src="colorful/screenshots/full-light.png" width="220"><br><sub>彩色斜向彩虹</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="pixel/screenshots/2.jpg" width="220"><br><sub>数字面板</sub></td>
-    <td align="center"><img src="pixel/screenshots/3.jpg" width="220"><br><sub>常用符号面板</sub></td>
-    <td align="center"><img src="pixel/screenshots/4.jpg" width="220"><br><sub>九键（T9）</sub></td>
-  </tr>
-</table>
-
-### 元旦布局实机截图
-
-<table>
-  <tr>
-    <td align="center"><img src="newyear/screenshots/0.jpg" width="220"><br><sub>元旦 2027 · 26 键中文</sub></td>
-    <td align="center"><img src="newyear/screenshots/1.jpg" width="220"><br><sub>元旦 2027 · 26 键英文</sub></td>
-    <td align="center"><img src="newyear/screenshots/5.jpg" width="220"><br><sub>元旦 2027 · 暗色 26 键</sub></td>
+    <td align="center"><img src="christmas/screenshots/0.jpg" width="220"><br><sub>圣诞颂</sub></td>
+    <td align="center"><img src="piano/screenshots/full-light.png" width="220"><br><sub>钢琴键盘</sub></td>
+    <td align="center"><img src="wetype/screenshots/0.jpg" width="220"><br><sub>微信输入法</sub></td>
+    <td align="center"><img src="sougou/screenshots/0.jpg" width="220"><br><sub>搜狗输入法</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="newyear/screenshots/2.jpg" width="220"><br><sub>数字面板</sub></td>
-    <td align="center"><img src="newyear/screenshots/3.jpg" width="220"><br><sub>常用符号面板</sub></td>
-    <td align="center"><img src="newyear/screenshots/4.jpg" width="220"><br><sub>九键（T9）</sub></td>
-  </tr>
-</table>
-
-### 十字绣布局实机截图
-
-<table>
-  <tr>
-    <td align="center"><img src="stitch/screenshots/0.jpg" width="220"><br><sub>十字绣 · 26 键中文</sub></td>
-    <td align="center"><img src="stitch/screenshots/1.jpg" width="220"><br><sub>十字绣 · 26 键英文</sub></td>
-    <td align="center"><img src="stitch/screenshots/5.jpg" width="220"><br><sub>十字绣 · 暗色 26 键</sub></td>
+    <td align="center"><img src="gboard/screenshots/0.jpg" width="220"><br><sub>Gboard</sub></td>
+    <td align="center"><img src="adcd/screenshots/0.jpg" width="220"><br><sub>字母顺序布局</sub></td>
+    <td align="center"><img src="comma_period/screenshots/0.jpg" width="220"><br><sub>逗号 / 句号分列</sub></td>
+    <td align="center"><img src="flypy/screenshots/0.jpg" width="220"><br><sub>小鹤双拼助记</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="stitch/screenshots/2.jpg" width="220"><br><sub>数字面板</sub></td>
-    <td align="center"><img src="stitch/screenshots/3.jpg" width="220"><br><sub>常用符号面板</sub></td>
-    <td align="center"><img src="stitch/screenshots/4.jpg" width="220"><br><sub>九键（T9）</sub></td>
-  </tr>
-</table>
-
-### FRIZON 布局实机截图
-
-<table>
-  <tr>
-    <td align="center"><img src="frizon/screenshots/0.jpg" width="220"><br><sub>FRIZON · 26 键中文</sub></td>
-    <td align="center"><img src="frizon/screenshots/1.jpg" width="220"><br><sub>FRIZON · 26 键英文</sub></td>
-    <td align="center"><img src="frizon/screenshots/5.jpg" width="220"><br><sub>FRIZON · 暗色 26 键</sub></td>
+    <td align="center"><img src="msdouble/screenshots/0.jpg" width="220"><br><sub>第二行加「；」</sub></td>
+    <td align="center"><img src="no_bubble/screenshots/0.jpg" width="220"><br><sub>无气泡</sub></td>
+    <td align="center"><img src="number_rows/screenshots/number_rows.jpg" width="220"><br><sub>顶部数字行</sub></td>
+    <td align="center"><img src="wubi_compact/screenshots/0.jpg" width="220"><br><sub>五笔紧凑</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="frizon/screenshots/2.jpg" width="220"><br><sub>数字面板</sub></td>
-    <td align="center"><img src="frizon/screenshots/3.jpg" width="220"><br><sub>常用符号面板</sub></td>
-    <td align="center"><img src="frizon/screenshots/4.jpg" width="220"><br><sub>九键（T9）</sub></td>
-  </tr>
-</table>
-
-### VERSA 布局实机截图
-
-<table>
-  <tr>
-    <td align="center"><img src="versa/screenshots/0.jpg" width="220"><br><sub>VERSA · 26 键中文（亮色）</sub></td>
-    <td align="center"><img src="versa/screenshots/1.jpg" width="220"><br><sub>VERSA · 26 键英文</sub></td>
-    <td align="center"><img src="versa/screenshots/5.jpg" width="220"><br><sub>VERSA · 暗色 26 键</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="versa/screenshots/2.jpg" width="220"><br><sub>数字面板</sub></td>
-    <td align="center"><img src="versa/screenshots/3.jpg" width="220"><br><sub>常用符号面板</sub></td>
-    <td align="center"><img src="versa/screenshots/4.jpg" width="220"><br><sub>九键（T9）</sub></td>
-  </tr>
-</table>
-
-### 清风布局实机截图
-
-<table>
-  <tr>
-    <td align="center"><img src="wind/screenshots/0.jpg" width="220"><br><sub>清风 · 26 键中文（亮色）</sub></td>
-    <td align="center"><img src="wind/screenshots/1.jpg" width="220"><br><sub>清风 · 26 键英文</sub></td>
-    <td align="center"><img src="wind/screenshots/5.jpg" width="220"><br><sub>清风 · 暗色 26 键</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="wind/screenshots/2.jpg" width="220"><br><sub>数字面板</sub></td>
-    <td align="center"><img src="wind/screenshots/3.jpg" width="220"><br><sub>常用符号面板</sub></td>
-    <td align="center"><img src="wind/screenshots/4.jpg" width="220"><br><sub>九键（T9）</sub></td>
-  </tr>
-</table>
-
-### 翡翠摩登布局实机截图
-
-<table>
-  <tr>
-    <td align="center"><img src="modernia/screenshots/0.jpg" width="220"><br><sub>翡翠摩登 · 26 键中文（亮色）</sub></td>
-    <td align="center"><img src="modernia/screenshots/1.jpg" width="220"><br><sub>翡翠摩登 · 26 键英文</sub></td>
-    <td align="center"><img src="modernia/screenshots/5.jpg" width="220"><br><sub>翡翠摩登 · 暗色 26 键</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="modernia/screenshots/2.jpg" width="220"><br><sub>数字面板</sub></td>
-    <td align="center"><img src="modernia/screenshots/3.jpg" width="220"><br><sub>常用符号面板</sub></td>
-    <td align="center"><img src="modernia/screenshots/4.jpg" width="220"><br><sub>九键（T9）</sub></td>
+    <td align="center"><img src="liquidglass/screenshots/0.png" width="220"><br><sub>液态玻璃</sub></td>
+    <td align="center"><img src="liquidglass-round/screenshots/0.png" width="220"><br><sub>液态玻璃（大圆角）</sub></td>
   </tr>
 </table>
 
 ## 安装
 
-在 Xime「设置 → 扩展商店 → 布局」中安装。
+在 Xime「设置 → 扩展商店」中下载布局，再到「设置 → 扩展 → 布局管理」中应用。
 
 ## 发布
 
