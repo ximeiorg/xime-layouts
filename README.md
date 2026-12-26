@@ -18,6 +18,8 @@
 | [`newyear`](newyear/xime.custom.yaml) | 元旦 2027 · 红金新年主题 |
 | [`goat`](goat/xime.custom.yaml) | 羊年新春 · 农历丁未羊年主题 · 默认红色（朱砂红/羊毛纹/萌羊立绘），内置「青草羊年」配色可选 |
 | [`snow`](snow/xime.custom.yaml) | 初雪 · 冬天下雪主题 · 上沿自然积雪 + 屋檐式积雪键帽（普通键 / 功能键两套不同雪形），亮暗双套，默认四菱形标识雪帽 Logo |
+| [`pudding`](pudding/xime.custom.yaml) | 焦糖布丁 · 暖奶茶色胶囊键帽 + 焦糖 `space` 字标空格，自制圆润粗体字 PuddingPop，亮暗双套 |
+| [`jelly`](jelly/xime.custom.yaml) | 果冻软糖 · 厚描边果冻键帽 + 柔光内晕 + 粉彩柔焦底，自制圆体字 JellyPop，亮暗双套 |
 | [`stitch`](stitch/xime.custom.yaml) | 十字绣 · 亚麻绣布 |
 | [`frizon`](frizon/xime.custom.yaml) | FRIZON · 几何科技 |
 | [`versa`](versa/xime.custom.yaml) | VERSA · 黄黑复古工业 |
@@ -74,6 +76,10 @@
     <td><img src="liquidglass/cover.jpg" width="220"></td>
     <td><img src="liquidglass-round/cover.jpg" width="220"></td>
     <td><img src="snow/cover.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td><img src="pudding/cover.jpg" width="220"></td>
+    <td><img src="jelly/cover.jpg" width="220"></td>
   </tr>
 </table>
 
@@ -144,6 +150,18 @@
     <td align="center"><img src="liquidglass/screenshots/0.png" width="220"><br><sub>液态玻璃</sub></td>
     <td align="center"><img src="liquidglass-round/screenshots/0.png" width="220"><br><sub>液态玻璃（大圆角）</sub></td>
     <td align="center"><img src="snow/screenshots/0.jpg" width="220"><br><sub>初雪</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="pudding/screenshots/0.jpg" width="220"><br><sub>焦糖布丁</sub></td>
+    <td align="center"><img src="pudding/screenshots/2.jpg" width="220"><br><sub>焦糖布丁 · 九键</sub></td>
+    <td align="center"><img src="pudding/screenshots/4.jpg" width="220"><br><sub>焦糖布丁 · 深色</sub></td>
+    <td align="center"><img src="pudding/screenshots/5.jpg" width="220"><br><sub>焦糖布丁 · 深色九键</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="jelly/screenshots/0.jpg" width="220"><br><sub>果冻软糖</sub></td>
+    <td align="center"><img src="jelly/screenshots/2.jpg" width="220"><br><sub>果冻软糖 · 九键</sub></td>
+    <td align="center"><img src="jelly/screenshots/4.jpg" width="220"><br><sub>果冻软糖 · 深色</sub></td>
+    <td align="center"><img src="jelly/screenshots/5.jpg" width="220"><br><sub>果冻软糖 · 深色九键</sub></td>
   </tr>
 </table>
 
