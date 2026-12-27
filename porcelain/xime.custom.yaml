@@ -1,0 +1,465 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# 瓷白（Porcelain）· 白瓷平色键帽 + 墨黑字 + 钴蓝回车
+#
+# 安装：保存为 Xime 用户目录的 rime/xime.custom.yaml，并将同级 themes/、fonts/
+#       一并放入 rime/，然后重新部署 / 重启输入法。
+#
+# 说明：
+#   · 参考浅色极简白灰键盘：浅灰底 + 白瓷圆角键帽 + 墨黑字母 + 钴蓝回车；
+#     功能键（Shift / 退格）用主题功能键色；键帽为纯平色 + 轻投影，不使用键帽背景图/渐变。
+#   · 内置 6 组配色（均含亮暗双套，可在 主题与定制 中切换）：
+#       瓷白 porcelain（默认，钴蓝回车）/ 青瓷 celadon / 绯瓷 rose /
+#       琥珀 amber / 紫釉 lavender / 墨瓷 graphite。
+#     配色只在 color_schemes 中定义；按键级颜色全部用主题记号（key / special / accent）驱动，
+#     切换配色时字母、功能键、回车、候选选中态会一起变化。
+#   · 26 键底行按参考图重排：[!?#, 123, 逗号, 空格, 句号, 中/英, 回车]，权重 1.5/1/1/3/1/1/1.5；
+#     123 键为组合字形（顶部 ' + 123 + 键盘小图标），上滑提交 '，下滑打开符号面板；逗号/句号下滑分别是键盘 / 灯泡图标。
+#   · 字母键上滑按参考图配置对应符号与快捷动作：
+#     a 选区(select_all)、f 行首(line_start)、g 表情面板、h 行尾(line_end)、
+#     x 剪切(cut)、c 复制(copy)、v 粘贴(paste)、b 剪贴板面板；
+#     q `、w ~、e +、r -、t =、y ¯、u {、i }、o :、p ?、z \、s ×、d ÷、j "、k /、l ;、n <、m >。
+#     图标通过 fonts/ 内自定义字形实现（Rubik 子集 + 10 个图标字形 + 标点/123 组合字形）。
+#   · 空格键沿用 Xime 默认样式：显示当前方案名与「空格」提示（不覆盖图标/底色）；
+#     中英键为地球图标，回车为主题强调色底 + 白色左折箭头。
+#   · 自带 Rubik 字体（fonts/Rubik-SemiBold.ttf / Rubik-Regular.ttf，SIL OFL 1.1，许可见 fonts/OFL.txt）。
+#   · 覆盖 26 键、英文 26 键、平板 26 键、数字面板、常用符号面板与九键。
+# ═══════════════════════════════════════════════════════════════════════════
+
+metadata:
+  app_name: Xime
+  app_version: ">=3.8.0"
+  platform: android
+  config_version: 1
+  generator: "Xime Config Generator"
+  modified_time: "2026-12-27"
+
+style:
+  color_scheme:
+    light: porcelain
+    dark: porcelain
+  dark_mode: 2
+
+candidate_bar_icons:
+  logo: "themes/porcelain/logo.svg"
+  logo_dark: "themes/porcelain/logo_dark.svg"
+  logo_background: false
+  toolbar_icon_tint: true
+  toolbar_icons:
+    emoji: "themes/porcelain/icons/emoji.svg"
+    clipboard: "themes/porcelain/icons/clipboard.svg"
+    schema: "themes/porcelain/icons/schema.svg"
+    switches: "themes/porcelain/icons/switches.svg"
+    quick_phrase: "themes/porcelain/icons/quick_phrase.svg"
+    symbol: "themes/porcelain/icons/symbol.svg"
+    float: "themes/porcelain/icons/float.svg"
+    select_all: "themes/porcelain/icons/select_all.svg"
+    undo: "themes/porcelain/icons/undo.svg"
+    redo: "themes/porcelain/icons/redo.svg"
+    copy: "themes/porcelain/icons/copy.svg"
+    paste: "themes/porcelain/icons/paste.svg"
+    home: "themes/porcelain/icons/home.svg"
+    end: "themes/porcelain/icons/end.svg"
+    handwriting_lookup: "themes/porcelain/icons/handwriting_lookup.svg"
+    edit: "themes/porcelain/icons/edit.svg"
+    voice: "themes/porcelain/icons/voice.svg"
+    hide_keyboard: "themes/porcelain/icons/hide_keyboard.svg"
+
+color_schemes:
+  porcelain:
+    name: "瓷白"
+    primary_color: 0x3C7EEF
+
+    keyboard_background:
+      type: solid
+      color: 0xE8E9EE
+      color_dark: 0x15161A
+    keyboard_bg_color: 0xE8E9EE
+
+    key_bg_color: 0xFFFFFF
+    key_bg_color_dark: 0x2A2C32
+    special_key_bg_color: 0xADB1BD
+    special_key_bg_color_dark: 0x474C57
+
+    key_text_color: 0x0B0D12
+    key_text_color_dark: 0xF5F6FA
+    candidate_text_color: 0x0B0D12
+    candidate_text_color_dark: 0xF5F6FA
+
+    candidate_selected_text_color: 0x2F6FE0
+    candidate_selected_text_color_dark: 0x7FB0FF
+    candidate_selected_bg_color: 0x333C7EEF
+    candidate_selected_bg_color_dark: 0x403C7EEF
+
+  celadon:
+    name: "青瓷"
+    primary_color: 0x2E8B7A
+
+    keyboard_background:
+      type: solid
+      color: 0xDCE7E3
+      color_dark: 0x111A18
+    keyboard_bg_color: 0xDCE7E3
+
+    key_bg_color: 0xF9FCFB
+    key_bg_color_dark: 0x23302D
+    special_key_bg_color: 0x9BB7B0
+    special_key_bg_color_dark: 0x3D514C
+
+    key_text_color: 0x10201C
+    key_text_color_dark: 0xEAF3F0
+    candidate_text_color: 0x10201C
+    candidate_text_color_dark: 0xEAF3F0
+
+    candidate_selected_text_color: 0x236F60
+    candidate_selected_text_color_dark: 0x7FD3C0
+    candidate_selected_bg_color: 0x332E8B7A
+    candidate_selected_bg_color_dark: 0x403E9F88
+
+  rose:
+    name: "绯瓷"
+    primary_color: 0xD14E6E
+
+    keyboard_background:
+      type: solid
+      color: 0xEFE3E6
+      color_dark: 0x1B1215
+    keyboard_bg_color: 0xEFE3E6
+
+    key_bg_color: 0xFFFBFB
+    key_bg_color_dark: 0x2E2226
+    special_key_bg_color: 0xC9A7AE
+    special_key_bg_color_dark: 0x4D3A40
+
+    key_text_color: 0x2A161B
+    key_text_color_dark: 0xFDF0F2
+    candidate_text_color: 0x2A161B
+    candidate_text_color_dark: 0xFDF0F2
+
+    candidate_selected_text_color: 0xB73A5B
+    candidate_selected_text_color_dark: 0xFF9DB5
+    candidate_selected_bg_color: 0x33D14E6E
+    candidate_selected_bg_color_dark: 0x40E06A88
+
+  amber:
+    name: "琥珀"
+    primary_color: 0xC07A1E
+
+    keyboard_background:
+      type: solid
+      color: 0xEDE7DC
+      color_dark: 0x191510
+    keyboard_bg_color: 0xEDE7DC
+
+    key_bg_color: 0xFFFDF8
+    key_bg_color_dark: 0x2D271E
+    special_key_bg_color: 0xC3B392
+    special_key_bg_color_dark: 0x4A4030
+
+    key_text_color: 0x211B10
+    key_text_color_dark: 0xF7F1E6
+    candidate_text_color: 0x211B10
+    candidate_text_color_dark: 0xF7F1E6
+
+    candidate_selected_text_color: 0x9A5E14
+    candidate_selected_text_color_dark: 0xF4C77A
+    candidate_selected_bg_color: 0x33C07A1E
+    candidate_selected_bg_color_dark: 0x40E0A040
+
+  lavender:
+    name: "紫釉"
+    primary_color: 0x6E5BC7
+
+    keyboard_background:
+      type: solid
+      color: 0xE8E5F0
+      color_dark: 0x14121D
+    keyboard_bg_color: 0xE8E5F0
+
+    key_bg_color: 0xFCFBFF
+    key_bg_color_dark: 0x262333
+    special_key_bg_color: 0xADA7C2
+    special_key_bg_color_dark: 0x3E3A52
+
+    key_text_color: 0x181528
+    key_text_color_dark: 0xF0EDFA
+    candidate_text_color: 0x181528
+    candidate_text_color_dark: 0xF0EDFA
+
+    candidate_selected_text_color: 0x5544A8
+    candidate_selected_text_color_dark: 0xBFB4FF
+    candidate_selected_bg_color: 0x336E5BC7
+    candidate_selected_bg_color_dark: 0x409B8CE8
+
+  graphite:
+    name: "墨瓷"
+    primary_color: 0x3B4252
+
+    keyboard_background:
+      type: solid
+      color: 0xE3E5E8
+      color_dark: 0x0E0F11
+    keyboard_bg_color: 0xE3E5E8
+
+    key_bg_color: 0xFFFFFF
+    key_bg_color_dark: 0x1E2024
+    special_key_bg_color: 0x9A9EA6
+    special_key_bg_color_dark: 0x35383F
+
+    key_text_color: 0x0B0D12
+    key_text_color_dark: 0xF3F4F6
+    candidate_text_color: 0x0B0D12
+    candidate_text_color_dark: 0xF3F4F6
+
+    candidate_selected_text_color: 0x2F3542
+    candidate_selected_text_color_dark: 0xCBD2DF
+    candidate_selected_bg_color: 0x333B4252
+    candidate_selected_bg_color_dark: 0x405E6678
+
+
+keyboard:
+  background:
+    alpha: 100
+    alpha_dark: 100
+    corner_radius: 18
+
+  key:
+    corner_radius: 6
+    alpha: 100
+    rim: 0
+    spacing_x: 2
+    spacing_y: 5
+    t9: { spacing_x: 2, spacing_y: 5 }
+    number: { spacing_x: 2, spacing_y: 5 }
+    stroke: { spacing_x: 2, spacing_y: 5 }
+    symbol: { spacing_x: 2, spacing_y: 5 }
+    qwerty_tablet: { corner_radius: 7, spacing_x: 2.5, spacing_y: 5.5 }
+    qwerty_en_tablet: { corner_radius: 7, spacing_x: 2.5, spacing_y: 5.5 }
+
+  shadow:
+    enabled: true
+    elevation: 2
+    shape_radius: 6
+
+  fonts:
+    key_font: "fonts/Rubik-SemiBold.ttf"
+    key_label_font: "fonts/Rubik-Regular.ttf"
+    candidate_font: ""
+    comment_font: ""
+
+  qwerty:
+    button_layout: standard
+    layout:
+      columns: 10
+      row_align: uniform
+      rows:
+        - [q, w, e, r, t, y, u, i, o, p]
+        - [a, s, d, f, g, h, j, k, l]
+        - [shift, z, x, c, v, b, n, m, delete]
+        - [symbol, mode_change, comma, space, period, earth, enter]
+    keys:
+      q: { swipe_up: { label: "`", value: "`" } }
+      w: { swipe_up: { label: "~", value: "~" } }
+      e: { swipe_up: { label: "+", value: "+" } }
+      r: { swipe_up: { label: "-", value: "-" } }
+      t: { swipe_up: { label: "=", value: "=" } }
+      y: { swipe_up: { label: "¯", value: "¯" } }
+      u: { swipe_up: { label: "{", value: "{" } }
+      i: { swipe_up: { label: "}", value: "}" } }
+      o: { swipe_up: { label: ":", value: ":" } }
+      p: { swipe_up: { label: "?", value: "?" } }
+      a: { swipe_up: { label: "", action: select_all } }
+      s: { swipe_up: { label: "×", value: "×" } }
+      d: { swipe_up: { label: "÷", value: "÷" } }
+      f: { swipe_up: { label: "", action: line_start } }
+      g: { swipe_up: { label: "", action: switch_route, value: emoji } }
+      h: { swipe_up: { label: "", action: line_end } }
+      j: { swipe_up: { label: "\"", value: "\"" } }
+      k: { swipe_up: { label: "/", value: "/" } }
+      l: { swipe_up: { label: ";", value: ";" } }
+      z: { swipe_up: { label: "\\", value: "\\" } }
+      x: { swipe_up: { label: "", action: cut } }
+      c: { swipe_up: { label: "", action: copy } }
+      v: { swipe_up: { label: "", action: paste } }
+      b: { swipe_up: { label: "", action: switch_route, value: clipboard } }
+      n: { swipe_up: { label: "<", value: "<" } }
+      m: { swipe_up: { label: ">", value: ">" } }
+      shift: { width: 1.5, icon: "themes/porcelain/key_icons/shift.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      delete: { width: 1.5, icon: "themes/porcelain/key_icons/delete.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, swipe_up: { action: clear_all, label: "" }, swipe_left: { action: command, value: clear_composition, label: "\u200B" }, swipe_right: { action: command, value: clear_composition, label: "\u200B" } }
+      symbol: { width: 1.5, icon: "themes/porcelain/key_icons/symbol.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      mode_change: { width: 1, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "", action: command, value: mode_change_number, bubble: false }, swipe_up: { label: "'", value: "'" }, swipe_down: { label: "", action: command, value: symbol } }
+      comma: { width: 1, tap: { label: "", value: ",", bubble: false }, swipe_up: { label: "[", value: "[" }, swipe_down: { label: "", action: command, value: symbol } }
+      period: { width: 1, tap: { label: "", value: ".", bubble: false }, swipe_up: { label: "]", value: "]" }, swipe_down: { label: "", action: command, value: emoji } }
+      earth: { width: 1, icon: "themes/porcelain/key_icons/globe.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "@language", action: toggle_ascii, bubble: false }, long_press: { display: bubble, values: [ { label: "选择输入法", action: command, value: show_ime_picker } ] } }
+      enter: { width: 1.5, icon: "themes/porcelain/key_icons/enter.svg", background: accent }
+
+  qwerty_en:
+    button_layout: standard
+    layout:
+      columns: 10
+      row_align: uniform
+      rows:
+        - [q, w, e, r, t, y, u, i, o, p]
+        - [a, s, d, f, g, h, j, k, l]
+        - [shift, z, x, c, v, b, n, m, delete]
+        - [symbol, mode_change, comma, space, period, earth, enter]
+    keys:
+      q: { swipe_up: { label: "`", value: "`" } }
+      w: { swipe_up: { label: "~", value: "~" } }
+      e: { swipe_up: { label: "+", value: "+" } }
+      r: { swipe_up: { label: "-", value: "-" } }
+      t: { swipe_up: { label: "=", value: "=" } }
+      y: { swipe_up: { label: "¯", value: "¯" } }
+      u: { swipe_up: { label: "{", value: "{" } }
+      i: { swipe_up: { label: "}", value: "}" } }
+      o: { swipe_up: { label: ":", value: ":" } }
+      p: { swipe_up: { label: "?", value: "?" } }
+      a: { swipe_up: { label: "", action: select_all } }
+      s: { swipe_up: { label: "×", value: "×" } }
+      d: { swipe_up: { label: "÷", value: "÷" } }
+      f: { swipe_up: { label: "", action: line_start } }
+      g: { swipe_up: { label: "", action: switch_route, value: emoji } }
+      h: { swipe_up: { label: "", action: line_end } }
+      j: { swipe_up: { label: "\"", value: "\"" } }
+      k: { swipe_up: { label: "/", value: "/" } }
+      l: { swipe_up: { label: ";", value: ";" } }
+      z: { swipe_up: { label: "\\", value: "\\" } }
+      x: { swipe_up: { label: "", action: cut } }
+      c: { swipe_up: { label: "", action: copy } }
+      v: { swipe_up: { label: "", action: paste } }
+      b: { swipe_up: { label: "", action: switch_route, value: clipboard } }
+      n: { swipe_up: { label: "<", value: "<" } }
+      m: { swipe_up: { label: ">", value: ">" } }
+      shift: { width: 1.5, icon: "themes/porcelain/key_icons/shift.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      delete: { width: 1.5, icon: "themes/porcelain/key_icons/delete.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, swipe_up: { action: clear_all, label: "" }, swipe_left: { action: command, value: clear_composition, label: "\u200B" }, swipe_right: { action: command, value: clear_composition, label: "\u200B" } }
+      symbol: { width: 1.5, icon: "themes/porcelain/key_icons/symbol.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      mode_change: { width: 1, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "", action: command, value: mode_change_number, bubble: false }, swipe_up: { label: "'", value: "'" }, swipe_down: { label: "", action: command, value: symbol } }
+      comma: { width: 1, tap: { label: "", value: ",", bubble: false }, swipe_up: { label: "[", value: "[" }, swipe_down: { label: "", action: command, value: symbol } }
+      period: { width: 1, tap: { label: "", value: ".", bubble: false }, swipe_up: { label: "]", value: "]" }, swipe_down: { label: "", action: command, value: emoji } }
+      earth: { width: 1, icon: "themes/porcelain/key_icons/globe.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "@language", action: toggle_ascii, bubble: false }, long_press: { display: bubble, values: [ { label: "选择输入法", action: command, value: show_ime_picker } ] } }
+      enter: { width: 1.5, icon: "themes/porcelain/key_icons/enter.svg", background: accent }
+
+  qwerty_tablet:
+    button_layout: standard
+    layout:
+      columns: 10
+      row_align: uniform
+      rows:
+        - [q, w, e, r, t, y, u, i, o, p]
+        - [a, s, d, f, g, h, j, k, l]
+        - [shift, z, x, c, v, b, n, m, delete]
+        - [symbol, mode_change, comma, space, period, earth, enter]
+    keys:
+      q: { swipe_up: { label: "`", value: "`" } }
+      w: { swipe_up: { label: "~", value: "~" } }
+      e: { swipe_up: { label: "+", value: "+" } }
+      r: { swipe_up: { label: "-", value: "-" } }
+      t: { swipe_up: { label: "=", value: "=" } }
+      y: { swipe_up: { label: "¯", value: "¯" } }
+      u: { swipe_up: { label: "{", value: "{" } }
+      i: { swipe_up: { label: "}", value: "}" } }
+      o: { swipe_up: { label: ":", value: ":" } }
+      p: { swipe_up: { label: "?", value: "?" } }
+      a: { swipe_up: { label: "", action: select_all } }
+      s: { swipe_up: { label: "×", value: "×" } }
+      d: { swipe_up: { label: "÷", value: "÷" } }
+      f: { swipe_up: { label: "", action: line_start } }
+      g: { swipe_up: { label: "", action: switch_route, value: emoji } }
+      h: { swipe_up: { label: "", action: line_end } }
+      j: { swipe_up: { label: "\"", value: "\"" } }
+      k: { swipe_up: { label: "/", value: "/" } }
+      l: { swipe_up: { label: ";", value: ";" } }
+      z: { swipe_up: { label: "\\", value: "\\" } }
+      x: { swipe_up: { label: "", action: cut } }
+      c: { swipe_up: { label: "", action: copy } }
+      v: { swipe_up: { label: "", action: paste } }
+      b: { swipe_up: { label: "", action: switch_route, value: clipboard } }
+      n: { swipe_up: { label: "<", value: "<" } }
+      m: { swipe_up: { label: ">", value: ">" } }
+      shift: { width: 1.5, icon: "themes/porcelain/key_icons/shift.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      delete: { width: 1.5, icon: "themes/porcelain/key_icons/delete.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, swipe_up: { action: clear_all, label: "" }, swipe_left: { action: command, value: clear_composition, label: "\u200B" }, swipe_right: { action: command, value: clear_composition, label: "\u200B" } }
+      symbol: { width: 1.5, icon: "themes/porcelain/key_icons/symbol.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      mode_change: { width: 1, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "", action: command, value: mode_change_number, bubble: false }, swipe_up: { label: "'", value: "'" }, swipe_down: { label: "", action: command, value: symbol } }
+      comma: { width: 1, tap: { label: "", value: ",", bubble: false }, swipe_up: { label: "[", value: "[" }, swipe_down: { label: "", action: command, value: symbol } }
+      period: { width: 1, tap: { label: "", value: ".", bubble: false }, swipe_up: { label: "]", value: "]" }, swipe_down: { label: "", action: command, value: emoji } }
+      earth: { width: 1, icon: "themes/porcelain/key_icons/globe.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "@language", action: toggle_ascii, bubble: false }, long_press: { display: bubble, values: [ { label: "选择输入法", action: command, value: show_ime_picker } ] } }
+      enter: { width: 1.5, icon: "themes/porcelain/key_icons/enter.svg", background: accent }
+
+  qwerty_en_tablet:
+    button_layout: standard
+    layout:
+      columns: 10
+      row_align: uniform
+      rows:
+        - [q, w, e, r, t, y, u, i, o, p]
+        - [a, s, d, f, g, h, j, k, l]
+        - [shift, z, x, c, v, b, n, m, delete]
+        - [symbol, mode_change, comma, space, period, earth, enter]
+    keys:
+      q: { swipe_up: { label: "`", value: "`" } }
+      w: { swipe_up: { label: "~", value: "~" } }
+      e: { swipe_up: { label: "+", value: "+" } }
+      r: { swipe_up: { label: "-", value: "-" } }
+      t: { swipe_up: { label: "=", value: "=" } }
+      y: { swipe_up: { label: "¯", value: "¯" } }
+      u: { swipe_up: { label: "{", value: "{" } }
+      i: { swipe_up: { label: "}", value: "}" } }
+      o: { swipe_up: { label: ":", value: ":" } }
+      p: { swipe_up: { label: "?", value: "?" } }
+      a: { swipe_up: { label: "", action: select_all } }
+      s: { swipe_up: { label: "×", value: "×" } }
+      d: { swipe_up: { label: "÷", value: "÷" } }
+      f: { swipe_up: { label: "", action: line_start } }
+      g: { swipe_up: { label: "", action: switch_route, value: emoji } }
+      h: { swipe_up: { label: "", action: line_end } }
+      j: { swipe_up: { label: "\"", value: "\"" } }
+      k: { swipe_up: { label: "/", value: "/" } }
+      l: { swipe_up: { label: ";", value: ";" } }
+      z: { swipe_up: { label: "\\", value: "\\" } }
+      x: { swipe_up: { label: "", action: cut } }
+      c: { swipe_up: { label: "", action: copy } }
+      v: { swipe_up: { label: "", action: paste } }
+      b: { swipe_up: { label: "", action: switch_route, value: clipboard } }
+      n: { swipe_up: { label: "<", value: "<" } }
+      m: { swipe_up: { label: ">", value: ">" } }
+      shift: { width: 1.5, icon: "themes/porcelain/key_icons/shift.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      delete: { width: 1.5, icon: "themes/porcelain/key_icons/delete.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, swipe_up: { action: clear_all, label: "" }, swipe_left: { action: command, value: clear_composition, label: "\u200B" }, swipe_right: { action: command, value: clear_composition, label: "\u200B" } }
+      symbol: { width: 1.5, icon: "themes/porcelain/key_icons/symbol.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      mode_change: { width: 1, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "", action: command, value: mode_change_number, bubble: false }, swipe_up: { label: "'", value: "'" }, swipe_down: { label: "", action: command, value: symbol } }
+      comma: { width: 1, tap: { label: "", value: ",", bubble: false }, swipe_up: { label: "[", value: "[" }, swipe_down: { label: "", action: command, value: symbol } }
+      period: { width: 1, tap: { label: "", value: ".", bubble: false }, swipe_up: { label: "]", value: "]" }, swipe_down: { label: "", action: command, value: emoji } }
+      earth: { width: 1, icon: "themes/porcelain/key_icons/globe.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "@language", action: toggle_ascii, bubble: false }, long_press: { display: bubble, values: [ { label: "选择输入法", action: command, value: show_ime_picker } ] } }
+      enter: { width: 1.5, icon: "themes/porcelain/key_icons/enter.svg", background: accent }
+
+  number:
+    keys:
+      delete: { icon: "themes/porcelain/key_icons/delete.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      enter: { icon: "themes/porcelain/key_icons/enter.svg", background: accent }
+      emoji: { icon: "themes/porcelain/icons/emoji.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+  common_symbols:
+    keys:
+      delete: { icon: "themes/porcelain/key_icons/delete.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      enter: { icon: "themes/porcelain/key_icons/enter.svg", background: accent }
+      emoji: { icon: "themes/porcelain/icons/emoji.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+
+  t9:
+    layout:
+      left: [candidates, symbol]
+      rows:
+        - ["1", "2", "3"]
+        - ["4", "5", "6"]
+        - ["7", "8", "9"]
+        - [number, space, earth]
+      right: [delete, wipe, enter]
+    side_symbols:
+      - "，"
+      - "。"
+      - "？"
+      - "！"
+    keys:
+      "1": { icon: "themes/porcelain/key_icons/diamond.svg" }
+      number: { width: 1, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      earth: { width: 1.2, icon: "themes/porcelain/key_icons/globe.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      symbol: { icon: "themes/porcelain/key_icons/symbol.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      delete: { icon: "themes/porcelain/key_icons/delete.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      wipe: { width: 1, icon: "themes/porcelain/key_icons/clear.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { action: command, value: clear_composition, bubble: false } }
+      enter: { icon: "themes/porcelain/key_icons/enter.svg", background: accent }

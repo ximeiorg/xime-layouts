@@ -20,6 +20,7 @@
 | [`snow`](snow/xime.custom.yaml) | 初雪 · 冬天下雪主题 · 上沿自然积雪 + 屋檐式积雪键帽（普通键 / 功能键两套不同雪形），亮暗双套，默认四菱形标识雪帽 Logo |
 | [`pudding`](pudding/xime.custom.yaml) | 焦糖布丁 · 暖奶茶色胶囊键帽 + 焦糖 `space` 字标空格，自制圆润粗体字 PuddingPop，亮暗双套 |
 | [`jelly`](jelly/xime.custom.yaml) | 果冻软糖 · 厚描边果冻键帽 + 柔光内晕 + 粉彩柔焦底，自制圆体字 JellyPop，亮暗双套 |
+| [`porcelain`](porcelain/xime.custom.yaml) | 瓷白 · 极简白灰平色键帽 + 墨黑字 + 钴蓝回车，图标手势（选区/行首/行尾/剪切/复制/粘贴）、组合 123 键，亮暗双套 |
 | [`stitch`](stitch/xime.custom.yaml) | 十字绣 · 亚麻绣布 |
 | [`frizon`](frizon/xime.custom.yaml) | FRIZON · 几何科技 |
 | [`versa`](versa/xime.custom.yaml) | VERSA · 黄黑复古工业 |
@@ -80,6 +81,7 @@
   <tr>
     <td><img src="pudding/cover.jpg" width="220"></td>
     <td><img src="jelly/cover.jpg" width="220"></td>
+    <td><img src="porcelain/cover.jpg" width="220"></td>
   </tr>
 </table>
 
@@ -111,6 +113,20 @@
 | `fcitx5_deep_blue` | 深蓝 | `#1565C0` / `#3F80CB` / `#2771C4`，白字 | 与亮色相同 | `#2196F3` |
 | `fcitx5_amoled` | 纯黑 | `#000000` / `#2E2E2E` / `#141414`，白字 | 与亮色相同 | `#80CBC4` |
 | `fcitx5_monokai` | Monokai | `#272822` / `#33342C` / `#2D2E27`，字 `#D6D6D6` | 与亮色相同 | `#B05279` |
+
+### 瓷白
+
+默认主题 `porcelain`（跟随系统）。参考浅色白灰键盘重绘：平色键帽不加键帽背景图/渐变，`corner_radius: 6` + 轻投影；功能键用冷灰，回车用钴蓝。
+
+| 主题 id | 名称 | 亮色 底 / 键 / 功能键 | 暗色 底 / 键 / 功能键 | 强调色 |
+|---|---|---|---|---|
+| `porcelain` | 瓷白（浅色 / 深色） | `#E8E9EE` / `#FFFFFF` / `#ADB1BD`，字 `#0B0D12` | `#15161A` / `#2A2C32` / `#474C57`，字 `#F5F6FA` | 钴蓝 `#3C7EEF` |
+
+- 26 键底行按参考图重排：`[!?#, 123, 逗号, 空格, 句号, 中/英, 回车]`（权重 1.5/1/1/3/1/1/1.5）；空格键沿用默认样式显示当前方案名。
+- 字母键上滑按参考图配置符号与快捷动作：`a` 选区、`f` 行首、`g` 表情面板、`h` 行尾、`x` 剪切、`c` 复制、`v` 粘贴、`b` 剪贴板面板；其余键为上滑符号（`q` `` ` ``、`w` `~`、`e` `+`、`r` `-`、`t` `=`、`y` `¯`、`u` `{`、`i` `}`、`o` `:`、`p` `?`、`z` `\`、`s` `×`、`d` `÷`、`j` `"`、`k` `/`、`l` `;`、`n` `<`、`m` `>`）。
+- 逗号/句号键上滑为 `[` / `]`，下滑为键盘 / 灯泡图标（打开符号 / 表情面板）；`123` 键使用 `123 + 键盘 + '` 组合字形，上滑提交 `'`，下滑打开符号面板。
+- 图标字形直接内嵌在随附的 Rubik 子集字体中（`fonts/Rubik-SemiBold.ttf`、`fonts/Rubik-Regular.ttf`，SIL OFL 1.1，许可 `fonts/OFL.txt`）。
+- 覆盖 26 键、英文 26 键、平板 26 键、数字面板、常用符号面板与九键。
 
 ## 实机截图
 
@@ -162,6 +178,12 @@
     <td align="center"><img src="jelly/screenshots/2.jpg" width="220"><br><sub>果冻软糖 · 九键</sub></td>
     <td align="center"><img src="jelly/screenshots/4.jpg" width="220"><br><sub>果冻软糖 · 深色</sub></td>
     <td align="center"><img src="jelly/screenshots/5.jpg" width="220"><br><sub>果冻软糖 · 深色九键</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="porcelain/screenshots/0.jpg" width="220"><br><sub>瓷白</sub></td>
+    <td align="center"><img src="porcelain/screenshots/1.jpg" width="220"><br><sub>瓷白 · 深色</sub></td>
+    <td align="center"><img src="porcelain/screenshots/2.jpg" width="220"><br><sub>瓷白 · 数字面板</sub></td>
+    <td align="center"><img src="porcelain/screenshots/3.jpg" width="220"><br><sub>瓷白 · 符号面板</sub></td>
   </tr>
 </table>
 
