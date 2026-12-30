@@ -22,7 +22,9 @@
 #   · 空格键沿用 Xime 默认样式：显示当前方案名与「空格」提示（不覆盖图标/底色）；
 #     中英键为地球图标，回车为主题强调色底 + 白色左折箭头。
 #   · 自带 Rubik 字体（fonts/Rubik-SemiBold.ttf / Rubik-Regular.ttf，SIL OFL 1.1，许可见 fonts/OFL.txt）。
-#   · 覆盖 26 键、英文 26 键、平板 26 键、数字面板、常用符号面板与九键。
+##   · 覆盖 26 键、英文 26 键、数字面板、常用符号面板与九键；
+#     平板 26 键为独立平板全键盘排布（Tab / Caps Lock / 左右 Shift / 光标键 / 表情），与手机布局有明显区分，
+#     在折叠屏或「键盘布局模式」切换时可直接看出手机 / 平板档变化。
 # ═══════════════════════════════════════════════════════════════════════════
 
 metadata:
@@ -341,13 +343,11 @@ keyboard:
   qwerty_tablet:
     button_layout: standard
     layout:
-      columns: 10
-      row_align: uniform
       rows:
-        - [q, w, e, r, t, y, u, i, o, p]
-        - [a, s, d, f, g, h, j, k, l]
-        - [shift, z, x, c, v, b, n, m, delete]
-        - [symbol, mode_change, comma, space, period, earth, enter]
+        - [tab, q, w, e, r, t, y, u, i, o, p, delete]
+        - [caps, a, s, d, f, g, h, j, k, l, enter]
+        - [shift_left, z, x, c, v, b, n, m, comma, period, shift_right]
+        - [mode_change, emoji, space, cursor_left, cursor_right, mode_change]
     keys:
       q: { swipe_up: { label: "`", value: "`" } }
       w: { swipe_up: { label: "~", value: "~" } }
@@ -375,25 +375,27 @@ keyboard:
       b: { swipe_up: { label: "", action: switch_route, value: clipboard } }
       n: { swipe_up: { label: "<", value: "<" } }
       m: { swipe_up: { label: ">", value: ">" } }
-      shift: { width: 1.5, icon: "themes/porcelain/key_icons/shift.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
-      delete: { width: 1.5, icon: "themes/porcelain/key_icons/delete.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, swipe_up: { action: clear_all, label: "" }, swipe_left: { action: command, value: clear_composition, label: "\u200B" }, swipe_right: { action: command, value: clear_composition, label: "\u200B" } }
-      symbol: { width: 1.5, icon: "themes/porcelain/key_icons/symbol.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
-      mode_change: { width: 1, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "", action: command, value: mode_change_number, bubble: false }, swipe_up: { label: "'", value: "'" }, swipe_down: { label: "", action: command, value: symbol } }
+      tab: { width: 1.1, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      caps: { width: 1.3, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      delete: { width: 1.1, icon: "themes/porcelain/key_icons/delete.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, swipe_up: { action: clear_all, label: "" }, swipe_left: { action: command, value: clear_composition, label: "\u200B" }, swipe_right: { action: command, value: clear_composition, label: "\u200B" } }
+      enter: { width: 1.4, icon: "themes/porcelain/key_icons/enter.svg", background: accent }
+      shift_left: { width: 1.6, icon: "themes/porcelain/key_icons/shift.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      shift_right: { width: 1.2, icon: "themes/porcelain/key_icons/shift.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
       comma: { width: 1, tap: { label: "", value: ",", bubble: false }, swipe_up: { label: "[", value: "[" }, swipe_down: { label: "", action: command, value: symbol } }
       period: { width: 1, tap: { label: "", value: ".", bubble: false }, swipe_up: { label: "]", value: "]" }, swipe_down: { label: "", action: command, value: emoji } }
-      earth: { width: 1, icon: "themes/porcelain/key_icons/globe.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "@language", action: toggle_ascii, bubble: false }, long_press: { display: bubble, values: [ { label: "选择输入法", action: command, value: show_ime_picker } ] } }
-      enter: { width: 1.5, icon: "themes/porcelain/key_icons/enter.svg", background: accent }
+      mode_change: { width: 1.2, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "", action: command, value: mode_change_number, bubble: false }, swipe_up: { label: "'", value: "'" }, swipe_down: { label: "", action: command, value: symbol } }
+      emoji: { icon: "themes/porcelain/icons/emoji.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      cursor_left: { background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      cursor_right: { background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
 
   qwerty_en_tablet:
     button_layout: standard
     layout:
-      columns: 10
-      row_align: uniform
       rows:
-        - [q, w, e, r, t, y, u, i, o, p]
-        - [a, s, d, f, g, h, j, k, l]
-        - [shift, z, x, c, v, b, n, m, delete]
-        - [symbol, mode_change, comma, space, period, earth, enter]
+        - [tab, q, w, e, r, t, y, u, i, o, p, delete]
+        - [caps, a, s, d, f, g, h, j, k, l, enter]
+        - [shift_left, z, x, c, v, b, n, m, comma, period, shift_right]
+        - [mode_change, emoji, space, cursor_left, cursor_right, mode_change]
     keys:
       q: { swipe_up: { label: "`", value: "`" } }
       w: { swipe_up: { label: "~", value: "~" } }
@@ -421,14 +423,18 @@ keyboard:
       b: { swipe_up: { label: "", action: switch_route, value: clipboard } }
       n: { swipe_up: { label: "<", value: "<" } }
       m: { swipe_up: { label: ">", value: ">" } }
-      shift: { width: 1.5, icon: "themes/porcelain/key_icons/shift.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
-      delete: { width: 1.5, icon: "themes/porcelain/key_icons/delete.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, swipe_up: { action: clear_all, label: "" }, swipe_left: { action: command, value: clear_composition, label: "\u200B" }, swipe_right: { action: command, value: clear_composition, label: "\u200B" } }
-      symbol: { width: 1.5, icon: "themes/porcelain/key_icons/symbol.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
-      mode_change: { width: 1, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "", action: command, value: mode_change_number, bubble: false }, swipe_up: { label: "'", value: "'" }, swipe_down: { label: "", action: command, value: symbol } }
+      tab: { width: 1.1, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      caps: { width: 1.3, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      delete: { width: 1.1, icon: "themes/porcelain/key_icons/delete.svg", background: special, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, swipe_up: { action: clear_all, label: "" }, swipe_left: { action: command, value: clear_composition, label: "\u200B" }, swipe_right: { action: command, value: clear_composition, label: "\u200B" } }
+      enter: { width: 1.4, icon: "themes/porcelain/key_icons/enter.svg", background: accent }
+      shift_left: { width: 1.6, icon: "themes/porcelain/key_icons/shift.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      shift_right: { width: 1.2, icon: "themes/porcelain/key_icons/shift.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
       comma: { width: 1, tap: { label: "", value: ",", bubble: false }, swipe_up: { label: "[", value: "[" }, swipe_down: { label: "", action: command, value: symbol } }
       period: { width: 1, tap: { label: "", value: ".", bubble: false }, swipe_up: { label: "]", value: "]" }, swipe_down: { label: "", action: command, value: emoji } }
-      earth: { width: 1, icon: "themes/porcelain/key_icons/globe.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "@language", action: toggle_ascii, bubble: false }, long_press: { display: bubble, values: [ { label: "选择输入法", action: command, value: show_ime_picker } ] } }
-      enter: { width: 1.5, icon: "themes/porcelain/key_icons/enter.svg", background: accent }
+      mode_change: { width: 1.2, background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA, tap: { label: "", action: command, value: mode_change_number, bubble: false }, swipe_up: { label: "'", value: "'" }, swipe_down: { label: "", action: command, value: symbol } }
+      emoji: { icon: "themes/porcelain/icons/emoji.svg", background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      cursor_left: { background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
+      cursor_right: { background: key, text_color: 0xFF0B0D12, text_color_dark: 0xFFF5F6FA }
 
   number:
     keys:

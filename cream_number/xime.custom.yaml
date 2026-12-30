@@ -1,0 +1,287 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# 奶霜（Cream）数字行版 · 奶油圆润键帽 · 顶部数字行 · 三套配色方案
+#
+# 安装：保存为 Xime 用户目录的 rime/xime.custom.yaml，并将同级 themes/、fonts/
+#       一并放入 rime/，然后重新部署 / 重启输入法。
+#
+# 说明：
+#   · 灵感来自三张奶油圆润键帽参考图的配色，内置三套配色方案（主题与定制中切换）：
+#       - 蜜桃奶霜 cream_peach（默认）：暖粉灰底 + 奶油白键帽 + 珊瑚橙功能/强调键；
+#       - 墨绿岩灰 cream_teal：深岩灰底 + 奶白键帽 + 银灰功能键 + 墨绿强调键；
+#       - 冰川雾蓝 cream_ice：雾蓝底 + 冰白键帽 + 浅冰蓝功能键 + 钴蓝强调键。
+#     每套方案均含亮色 / 暗色双套（_dark 字段 + primary_color_dark 指定暗色强调色）。
+#   · 键帽为纯平色 + 大圆角胶囊 + 柔和投影，不使用键帽背景图；按键级颜色全部用主题记号：
+#       字母/空格/标点 → key；功能键（Shift/退格/符号/地球）→ special；
+#       ?123 与回车 → accent（随方案主色切换，暗色用 primary_color_dark）。
+#   · 键盘底板为原创柔光奶霜背景（themes/cream/bg_<方案>.png / *_dark.png）：
+#     柔和渐变 + 奶霜波纹 + 光斑气泡，三套方案各自独立的一套亮暗背景。
+#   · 自带圆润字体 fonts/PuddingPop.ttf 与 fonts/PuddingPopRound.ttf
+#     （由 Black Han Sans / Jua 子集改名，SIL OFL 1.1，许可见 fonts/）。
+#   · 候选栏 logo 为三颗对应配色的立体圆角键帽；18 个工具栏图标均为原创重绘的圆头粗线图标。
+#   · 数字行版：在 qwertyuiop 上方新增一行数字 1-0（点按直接上屏），
+#     26 键字母 q-p 的上滑由原来的数字 1-0 改为对应上档符号 ! @ # $ % ^ & * ( )；
+#     其余按键手势与 cream 保持一致。
+#   · 仅改配色与外观，不改键位与手势。
+# ═══════════════════════════════════════════════════════════════════════════
+
+metadata:
+  app_name: Xime
+  app_version: ">=3.8.0"
+  platform: android
+  config_version: 1
+  generator: "Xime Config Generator"
+  modified_time: "2026-12-30"
+
+style:
+  color_scheme:
+    light: cream_peach
+    dark: cream_peach
+  dark_mode: 2 # 0=浅色 1=深色 2=跟随系统
+
+candidate_bar_icons:
+  logo: "themes/cream/logo.svg"
+  logo_dark: "themes/cream/logo_dark.svg"
+  logo_background: false
+  toolbar_icon_tint: true
+  toolbar_icons:
+    emoji: "themes/cream/toolbar_icons/emoji.svg"
+    clipboard: "themes/cream/toolbar_icons/clipboard.svg"
+    schema: "themes/cream/toolbar_icons/schema.svg"
+    switches: "themes/cream/toolbar_icons/switches.svg"
+    quick_phrase: "themes/cream/toolbar_icons/quick_phrase.svg"
+    symbol: "themes/cream/toolbar_icons/symbol.svg"
+    float: "themes/cream/toolbar_icons/float.svg"
+    select_all: "themes/cream/toolbar_icons/select_all.svg"
+    undo: "themes/cream/toolbar_icons/undo.svg"
+    redo: "themes/cream/toolbar_icons/redo.svg"
+    copy: "themes/cream/toolbar_icons/copy.svg"
+    paste: "themes/cream/toolbar_icons/paste.svg"
+    home: "themes/cream/toolbar_icons/home.svg"
+    end: "themes/cream/toolbar_icons/end.svg"
+    handwriting_lookup: "themes/cream/toolbar_icons/handwriting_lookup.svg"
+    edit: "themes/cream/toolbar_icons/edit.svg"
+    voice: "themes/cream/toolbar_icons/voice.svg"
+    hide_keyboard: "themes/cream/toolbar_icons/hide_keyboard.svg"
+
+color_schemes:
+  # 参考图 1：暖粉灰桌面 + 奶油白键帽 + 珊瑚橙
+  cream_peach:
+    name: "蜜桃奶霜"
+    primary_color: 0xE8795F
+    primary_color_dark: 0xFFAE99
+
+    keyboard_background:
+      type: image
+      src: themes/cream/bg_peach.png
+      src_dark: themes/cream/bg_peach_dark.png
+      fit: cover
+    keyboard_bg_color: 0xE9D8D0
+
+    key_bg_color: 0xFBF6E8
+    key_bg_color_dark: 0x382D2A
+    special_key_bg_color: 0xF6C3B2
+    special_key_bg_color_dark: 0x614840
+
+    key_text_color: 0x463A35
+    key_text_color_dark: 0xFFF1E9
+    candidate_bar_bg_color: 0xCCEADCD5
+    candidate_bar_bg_color_dark: 0xCC2B211F
+    candidate_text_color: 0x463A35
+    candidate_text_color_dark: 0xFFF1E9
+
+    candidate_selected_text_color: 0xC9533B
+    candidate_selected_text_color_dark: 0xFFB3A0
+    candidate_selected_bg_color: 0x33E8795F
+    candidate_selected_bg_color_dark: 0x40FFAE99
+
+  # 参考图 2：深岩灰桌面 + 奶白键帽 + 银灰功能键 + 墨绿强调键
+  cream_teal:
+    name: "墨绿岩灰"
+    primary_color: 0x1F7A6E
+    primary_color_dark: 0x66D6C2
+
+    keyboard_background:
+      type: image
+      src: themes/cream/bg_teal.png
+      src_dark: themes/cream/bg_teal_dark.png
+      fit: cover
+    keyboard_bg_color: 0x3E4752
+
+    key_bg_color: 0xF5F2EA
+    key_bg_color_dark: 0x2A3431
+    special_key_bg_color: 0xCDCDC9
+    special_key_bg_color_dark: 0x43524C
+
+    key_text_color: 0x2D3238
+    key_text_color_dark: 0xEDF4EF
+    candidate_bar_bg_color: 0xCC3F4852
+    candidate_bar_bg_color_dark: 0xCC1B2523
+    candidate_text_color: 0xF5F2EA
+    candidate_text_color_dark: 0xEDF4EF
+
+    candidate_selected_text_color: 0x8FE4D3
+    candidate_selected_text_color_dark: 0x8FE6D5
+    candidate_selected_bg_color: 0x331F7A6E
+    candidate_selected_bg_color_dark: 0x4046C7B2
+
+  # 参考图 3：雾蓝灰桌面 + 冰白键帽 + 浅冰蓝功能键 + 钴蓝强调键
+  cream_ice:
+    name: "冰川雾蓝"
+    primary_color: 0x3F7BD8
+    primary_color_dark: 0x8FC0FF
+
+    keyboard_background:
+      type: image
+      src: themes/cream/bg_ice.png
+      src_dark: themes/cream/bg_ice_dark.png
+      fit: cover
+    keyboard_bg_color: 0xDAE5F2
+
+    key_bg_color: 0xF7FAFE
+    key_bg_color_dark: 0x283548
+    special_key_bg_color: 0xD2DFF0
+    special_key_bg_color_dark: 0x41556F
+
+    key_text_color: 0x27313F
+    key_text_color_dark: 0xEAF3FF
+    candidate_bar_bg_color: 0xCCE0EAF5
+    candidate_bar_bg_color_dark: 0xCC182434
+    candidate_text_color: 0x27313F
+    candidate_text_color_dark: 0xEAF3FF
+
+    candidate_selected_text_color: 0x2F66C4
+    candidate_selected_text_color_dark: 0x9BC8FF
+    candidate_selected_bg_color: 0x333F7BD8
+    candidate_selected_bg_color_dark: 0x408FC0FF
+
+keyboard:
+  background:
+    alpha: 100
+    alpha_dark: 100
+    corner_radius: 22
+
+  key:
+    corner_radius: 8
+    alpha: 100
+    rim: 0
+    spacing_x: 2.5
+    spacing_y: 4.5
+    t9: { spacing_x: 2.5, spacing_y: 4.5 }
+    number: { spacing_x: 2.5, spacing_y: 4.5 }
+    stroke: { spacing_x: 2.5, spacing_y: 4.5 }
+    symbol: { spacing_x: 2.5, spacing_y: 4.5 }
+    # 数字行版为 5 行：压缩 26 键纵向行距，避免键盘整体过高
+    qwerty: { spacing_x: 2.5, spacing_y: 2.5 }
+    qwerty_en_tablet: { corner_radius: 10, spacing_x: 3, spacing_y: 5.5 }
+    qwerty_tablet: { corner_radius: 10, spacing_x: 3, spacing_y: 5.5 }
+
+  shadow:
+    enabled: true
+    elevation: 3
+    shape_radius: 8
+
+  fonts:
+    key_font: "fonts/PuddingPop.ttf"
+    key_label_font: "fonts/PuddingPopRound.ttf"
+    candidate_font: ""
+    comment_font: ""
+
+  # 底行重排为 [?123, 逗号, 空格, 句号, 中/英, 回车]：逗号与句号分列空格两侧，中英与回车靠右；
+  # ?123 与回车使用强调色；Shift / 退格 / 符号 / 地球等保持功能键色；字母与空格保持键帽色
+  qwerty:
+    layout:
+      columns: 10
+      row_align: uniform
+      rows:
+        - ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"]
+        - [q, w, e, r, t, y, u, i, o, p]
+        - [a, s, d, f, g, h, j, k, l]
+        - [shift, z, x, c, v, b, n, m, delete]
+        - [mode_change, comma, space, period, earth, enter]
+    keys:
+      "1": { tap: "1" }
+      "2": { tap: "2" }
+      "3": { tap: "3" }
+      "4": { tap: "4" }
+      "5": { tap: "5" }
+      "6": { tap: "6" }
+      "7": { tap: "7" }
+      "8": { tap: "8" }
+      "9": { tap: "9" }
+      "0": { tap: "0" }
+      q: { swipe_up: "!" }
+      w: { swipe_up: "@" }
+      e: { swipe_up: "#" }
+      r: { swipe_up: "$" }
+      t: { swipe_up: "%" }
+      y: { swipe_up: "^" }
+      u: { swipe_up: "&" }
+      i: { swipe_up: "*" }
+      o: { swipe_up: "(" }
+      p: { swipe_up: ")" }
+      mode_change: { width: 1.5, background: accent }
+      comma: { width: 1.0 }
+      space: { width: 4.0 }
+      period: { width: 1.0, tap: { label: "。", value: ".", bubble: false } }
+      earth: { width: 1.0 }
+      enter: { width: 1.5, background: accent }
+  qwerty_en:
+    layout:
+      columns: 10
+      row_align: uniform
+      rows:
+        - ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"]
+        - [q, w, e, r, t, y, u, i, o, p]
+        - [a, s, d, f, g, h, j, k, l]
+        - [shift, z, x, c, v, b, n, m, delete]
+        - [mode_change, comma, space, period, earth, enter]
+    keys:
+      "1": { tap: "1" }
+      "2": { tap: "2" }
+      "3": { tap: "3" }
+      "4": { tap: "4" }
+      "5": { tap: "5" }
+      "6": { tap: "6" }
+      "7": { tap: "7" }
+      "8": { tap: "8" }
+      "9": { tap: "9" }
+      "0": { tap: "0" }
+      q: { swipe_up: "!" }
+      w: { swipe_up: "@" }
+      e: { swipe_up: "#" }
+      r: { swipe_up: "$" }
+      t: { swipe_up: "%" }
+      y: { swipe_up: "^" }
+      u: { swipe_up: "&" }
+      i: { swipe_up: "*" }
+      o: { swipe_up: "(" }
+      p: { swipe_up: ")" }
+      mode_change: { width: 1.5, background: accent }
+      comma: { width: 1.0 }
+      space: { width: 4.0 }
+      period: { width: 1.0, tap: { label: ".", value: ".", bubble: false } }
+      earth: { width: 1.0 }
+      enter: { width: 1.5, background: accent }
+  qwerty_tablet:
+    keys:
+      mode_change: { background: accent }
+      enter: { background: accent }
+  qwerty_en_tablet:
+    keys:
+      mode_change: { background: accent }
+      enter: { background: accent }
+  number:
+    keys:
+      enter: { background: accent }
+  common_symbols:
+    keys:
+      enter: { background: accent }
+  t9:
+    keys:
+      enter: { background: accent }
+  stroke:
+    keys:
+      enter: { background: accent }
+  handwriting:
+    keys:
+      enter: { background: accent }

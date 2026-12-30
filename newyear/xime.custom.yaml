@@ -66,8 +66,11 @@ color_schemes:
       fit: cover
     keyboard_bg_color: 0xB71C1C
 
-    key_bg_color: 0xFFFBF0
-    key_bg_color_dark: 0x2A2024
+    # 键面由 key.9.png / key_dark.9.png 完整提供；显式近透明（不能用 0x00000000：会被按不透明纯黑解析，
+    # 菜单栏等复用 keyBgColor 的界面会变纯黑；也不能删除，否则回退系统默认）
+    key_bg_color: 0x01000000
+    key_bg_color_dark: 0x01000000
+    # 功能键键面由 key_special*.9.png 提供；此色仅用于图标文字对比度与滑动气泡
     special_key_bg_color: 0xF4E0B5
     special_key_bg_color_dark: 0x3B2B2F
 
@@ -96,47 +99,50 @@ keyboard:
     spacing_y: 4.25
     background_image: "themes/newyear/key.9.png"
     background_image_dark: "themes/newyear/key_dark.9.png"
+    background_image_special: "themes/newyear/key_special.9.png"
+    background_image_special_dark: "themes/newyear/key_special_dark.9.png"
 
   shadow:
-    enabled: true
+    # 键帽底缘由 key.9.png 图片自带；关闭额外投影，避免透明底/整图键帽再露出纯色投影块
+    enabled: false
     elevation: 2
     shape_radius: 4
 
-  # 只强调 ?123 与回车：亮色鎏金键 + 深红字，暗色中国红键 + 暖金字
+  # 功能键键面由 key_special.9.png / key_special_dark.9.png 提供；?123 与回车文字保持深红/暖金
   qwerty:
     keys:
-      mode_change: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
-      enter: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      mode_change: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      enter: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
   qwerty_en:
     keys:
-      mode_change: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
-      enter: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      mode_change: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      enter: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
   qwerty_tablet:
     keys:
-      mode_change: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
-      enter: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      mode_change: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      enter: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
   qwerty_en_tablet:
     keys:
-      mode_change: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
-      enter: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      mode_change: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      enter: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
   number:
     keys:
-      enter: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      enter: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
   common_symbols:
     keys:
-      enter: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      enter: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
   t9:
     keys:
-      enter: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      enter: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
   stroke:
     keys:
-      enter: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      enter: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
   handwriting:
     keys:
-      enter: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      enter: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
   number_tablet:
     keys:
-      enter: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      enter: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
   common_symbols_tablet:
     keys:
-      enter: { background: 0xE6B347, background_dark: 0xA62126, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }
+      enter: { background: 0x01000000, background_dark: 0x01000000, text_color: 0x6B1416, text_color_dark: 0xFFF1D6 }

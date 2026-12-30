@@ -49,8 +49,8 @@ color_schemes:
     keyboard_bg_color: 0xEFE4D0
 
     # 米白绣布键帽 / 亚麻暖灰功能键；暗色为靛蓝深灰绣布
-    key_bg_color: 0xFFFAF0
-    key_bg_color_dark: 0x2D3541
+    key_bg_color: 0x01FFFAF0
+    key_bg_color_dark: 0x012D3541
     special_key_bg_color: 0xE7D7BD
     special_key_bg_color_dark: 0x3B4553
 
@@ -81,6 +81,8 @@ keyboard:
     spacing_y: 4.25
     background_image: "themes/stitch/key.9.png"
     background_image_dark: "themes/stitch/key_dark.9.png"
+    background_image_special: "themes/stitch/key_special.9.png"
+    background_image_special_dark: "themes/stitch/key_special_dark.9.png"
 
   shadow:
     enabled: true
@@ -97,38 +99,50 @@ keyboard:
   # 只强调 ?123 与回车：砖红绣线键 + 米白字
   qwerty:
     keys:
-      mode_change: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
-      enter: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      comma: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      space: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      earth: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      mode_change: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      enter: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
   qwerty_en:
     keys:
-      mode_change: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
-      enter: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      comma: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      space: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      earth: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      mode_change: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      enter: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
   qwerty_tablet:
     keys:
-      mode_change: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
-      enter: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      comma: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      space: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      earth: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      mode_change: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      enter: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
   qwerty_en_tablet:
     keys:
-      mode_change: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
-      enter: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      comma: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      space: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      earth: { background_image: "themes/stitch/key.9.png", background_image_dark: "themes/stitch/key_dark.9.png" }
+      mode_change: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      enter: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
   number:
     keys:
-      enter: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      enter: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
   common_symbols:
     keys:
-      enter: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      enter: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
   t9:
     keys:
-      enter: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      enter: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
   stroke:
     keys:
-      enter: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      enter: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
   handwriting:
     keys:
-      enter: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      enter: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
   number_tablet:
     keys:
-      enter: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      enter: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
   common_symbols_tablet:
     keys:
-      enter: { background: 0xA84338, background_dark: 0x9E3A33, text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }
+      enter: { background: 0x01A84338, background_dark: 0x019E3A33, background_image: "themes/stitch/key_accent.9.png", background_image_dark: "themes/stitch/key_accent_dark.9.png", text_color: 0xFFF6E7, text_color_dark: 0xFFF3E2 }

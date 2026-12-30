@@ -15,12 +15,17 @@
 | [`fcitx5`](fcitx5/xime.custom.yaml) | Fcitx5 for Android 风格 · 6 套主题 |
 | [`christmas`](christmas/xime.custom.yaml) | 圣诞颂 · 圣诞红 / 奶油白 |
 | [`pixel`](pixel/xime.custom.yaml) | 像素街机 · 像素字体与图标 |
+| [`pixel_number`](pixel_number/xime.custom.yaml) | 像素街机数字行版 · 在 qwerty 上方新增数字行 1-0，字母上滑改为上档符号 `! @ # $ % ^ & * ( )`，行距收紧 |
 | [`newyear`](newyear/xime.custom.yaml) | 元旦 2027 · 红金新年主题 |
 | [`goat`](goat/xime.custom.yaml) | 羊年新春 · 农历丁未羊年主题 · 默认红色（朱砂红/羊毛纹/萌羊立绘），内置「青草羊年」配色可选 |
 | [`snow`](snow/xime.custom.yaml) | 初雪 · 冬天下雪主题 · 上沿自然积雪 + 屋檐式积雪键帽（普通键 / 功能键两套不同雪形），亮暗双套，默认四菱形标识雪帽 Logo |
 | [`pudding`](pudding/xime.custom.yaml) | 焦糖布丁 · 暖奶茶色胶囊键帽 + 焦糖 `space` 字标空格，自制圆润粗体字 PuddingPop，亮暗双套 |
 | [`jelly`](jelly/xime.custom.yaml) | 果冻软糖 · 厚描边果冻键帽 + 柔光内晕 + 粉彩柔焦底，自制圆体字 JellyPop，亮暗双套 |
 | [`porcelain`](porcelain/xime.custom.yaml) | 瓷白 · 极简白灰平色键帽 + 墨黑字 + 钴蓝回车，图标手势（选区/行首/行尾/剪切/复制/粘贴）、组合 123 键，亮暗双套 |
+| [`porcelain_number`](porcelain_number/xime.custom.yaml) | 瓷白数字行版 · 在 qwerty 上方新增数字行 1-0，保留字母符号上滑与 7 键底行，行距收紧 |
+| [`cream`](cream/xime.custom.yaml) | 奶霜 · 奶油圆润键帽 + 三套配色（蜜桃奶霜 / 墨绿岩灰 / 冰川雾蓝），圆体字、原创柔光背景与重绘工具栏图标，亮暗双套 |
+| [`cream_number`](cream_number/xime.custom.yaml) | 奶霜数字行版 · 基于奶霜，在 qwerty 上方新增数字行 1-0，字母上滑改为上档符号 `! @ # $ % ^ & * ( )`，行距收紧，三套配色 |
+| [`redline`](redline/xime.custom.yaml) | 红线终端 · 工业诊断终端风：白纸/黑底网格 + 信号红功能键，原创技术雷达与斜纹背景，亮暗双套 |
 | [`stitch`](stitch/xime.custom.yaml) | 十字绣 · 亚麻绣布 |
 | [`frizon`](frizon/xime.custom.yaml) | FRIZON · 几何科技 |
 | [`versa`](versa/xime.custom.yaml) | VERSA · 黄黑复古工业 |
@@ -82,6 +87,19 @@
     <td><img src="pudding/cover.jpg" width="220"></td>
     <td><img src="jelly/cover.jpg" width="220"></td>
     <td><img src="porcelain/cover.jpg" width="220"></td>
+    <td><img src="cream/cover.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td><img src="cream_number/cover.jpg" width="220"></td>
+    <td><img src="cream_number/banner.jpg" width="220"></td>
+    <td><img src="pixel_number/cover.jpg" width="220"></td>
+    <td><img src="porcelain_number/cover.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td><img src="pixel_number/banner.jpg" width="220"></td>
+    <td><img src="porcelain_number/banner.jpg" width="220"></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
@@ -114,6 +132,23 @@
 | `fcitx5_amoled` | 纯黑 | `#000000` / `#2E2E2E` / `#141414`，白字 | 与亮色相同 | `#80CBC4` |
 | `fcitx5_monokai` | Monokai | `#272822` / `#33342C` / `#2D2E27`，字 `#D6D6D6` | 与亮色相同 | `#B05279` |
 
+### 奶霜
+
+默认主题 `cream_peach`（跟随系统）。参考三张奶油圆润键帽配色图绘制，内置三套配色方案，每套均有亮 / 暗双套：
+
+| 主题 id | 名称 | 亮色 底 / 键 / 功能键 | 暗色 底 / 键 / 功能键 | 强调色（亮 / 暗） |
+|---|---|---|---|---|
+| `cream_peach` | 蜜桃奶霜（默认） | 暖粉灰柔光 / 奶油白 `#FBF6E8` / 浅珊瑚 `#F6C3B2`，字 `#463A35` | 深可可 / `#382D2A` / `#614840`，字 `#FFF1E9` | 珊瑚 `#E8795F` / `#FFAE99` |
+| `cream_teal` | 墨绿岩灰 | 深岩灰柔光 / 奶白 `#F5F2EA` / 银灰 `#CDCDC9`，字 `#2D3238` | 深墨绿 / `#2A3431` / `#43524C`，字 `#EDF4EF` | 墨绿 `#1F7A6E` / `#66D6C2` |
+| `cream_ice` | 冰川雾蓝 | 雾蓝柔光 / 冰白 `#F7FAFE` / 浅冰蓝 `#D2DFF0`，字 `#27313F` | 深蓝 / `#283548` / `#41556F`，字 `#EAF3FF` | 钴蓝 `#3F7BD8` / `#8FC0FF` |
+
+- 键帽为纯平色 + 大圆角 + 柔和投影（不使用键帽背景图），按键级颜色全部用主题记号驱动：字母/空格/标点 → `key`，Shift/退格/符号/地球 → `special`，`?123` 与回车 → `accent`（暗色取 `primary_color_dark`）。
+- 键盘底板为三套原创柔光奶霜背景（`themes/cream/bg_<方案>.png` / `_dark.png`）：渐变 + 奶霜波纹 + 光斑气泡；候选栏半透明融底。
+- 自带圆润字体 `fonts/PuddingPop.ttf`、`fonts/PuddingPopRound.ttf`（SIL OFL 1.1，许可见 `cream/fonts/`）；候选栏 logo 为三颗立体圆角键帽，18 个工具栏图标为原创圆头粗线重绘。
+- 26 键底行重排为 `[?123, 逗号, 空格, 句号, 中/英, 回车]`，逗号与句号分列空格两侧；键帽圆角 `8dp`。
+- 依赖 Xime `>=3.8.0` 的 `color_schemes.*.primary_color_dark` 字段（暗色强调色；未安装对应版本时暗色会回退为提亮主色）。
+- 同风格的顶部数字行版本见 [`cream_number`](cream_number/xime.custom.yaml)：在 `qwertyuiop` 上方增加一行数字 1-0，字母 `q`-`p` 上滑改为 `! @ # $ % ^ & * ( )`，并将 26 键行距收紧到 `2.5dp`；配色、字体、背景与图标与奶霜完全一致。
+
 ### 瓷白
 
 默认主题 `porcelain`（跟随系统）。参考浅色白灰键盘重绘：平色键帽不加键帽背景图/渐变，`corner_radius: 6` + 轻投影；功能键用冷灰，回车用钴蓝。
@@ -126,7 +161,15 @@
 - 字母键上滑按参考图配置符号与快捷动作：`a` 选区、`f` 行首、`g` 表情面板、`h` 行尾、`x` 剪切、`c` 复制、`v` 粘贴、`b` 剪贴板面板；其余键为上滑符号（`q` `` ` ``、`w` `~`、`e` `+`、`r` `-`、`t` `=`、`y` `¯`、`u` `{`、`i` `}`、`o` `:`、`p` `?`、`z` `\`、`s` `×`、`d` `÷`、`j` `"`、`k` `/`、`l` `;`、`n` `<`、`m` `>`）。
 - 逗号/句号键上滑为 `[` / `]`，下滑为键盘 / 灯泡图标（打开符号 / 表情面板）；`123` 键使用 `123 + 键盘 + '` 组合字形，上滑提交 `'`，下滑打开符号面板。
 - 图标字形直接内嵌在随附的 Rubik 子集字体中（`fonts/Rubik-SemiBold.ttf`、`fonts/Rubik-Regular.ttf`，SIL OFL 1.1，许可 `fonts/OFL.txt`）。
-- 覆盖 26 键、英文 26 键、平板 26 键、数字面板、常用符号面板与九键。
+- 覆盖 26 键、英文 26 键、数字面板、常用符号面板与九键；平板 26 键为独立平板排布（Tab / Caps Lock / 左右 Shift / 光标键 / 表情），可在折叠屏或大屏「布局与显示 → 键盘布局模式」中自动 / 强制切换。
+
+### 数字行版本
+
+`cream_number`、`pixel_number`、`porcelain_number` 分别在 `cream`、`pixel`、`porcelain` 基础上，在 `qwertyuiop` 上方新增一行数字 `1`–`0`（点按直接上屏），并将手机 26 键纵向行距收紧到 `2.5dp`（平板布局保持不变）：
+
+- `cream_number`：字母 `q`–`p` 上滑由数字改为 `! @ # $ % ^ & * ( )`；其余同奶霜。
+- `pixel_number`：字母 `q`–`p` 上滑由数字改为 `! @ # $ % ^ & * ( )`；保留像素字体、像素图标与橙红强调键。
+- `porcelain_number`：字母键上滑原本即为符号（`` ` ``、`~`、`+`…），保持不变；保留 7 键底行与 Rubik 图标字形。
 
 ## 实机截图
 
@@ -184,6 +227,42 @@
     <td align="center"><img src="porcelain/screenshots/1.jpg" width="220"><br><sub>瓷白 · 深色</sub></td>
     <td align="center"><img src="porcelain/screenshots/2.jpg" width="220"><br><sub>瓷白 · 数字面板</sub></td>
     <td align="center"><img src="porcelain/screenshots/3.jpg" width="220"><br><sub>瓷白 · 符号面板</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="redline/cover.jpg" width="220"><br><sub>红线终端</sub></td>
+    <td align="center"><img src="redline/screenshots/0.jpg" width="220"><br><sub>红线终端 · 键盘</sub></td>
+    <td align="center"><img src="redline/banner.jpg" width="220"><br><sub>红线终端 · 横幅</sub></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="cream/cover.jpg" width="220"><br><sub>奶霜 · 蜜桃奶霜</sub></td>
+    <td align="center"><img src="cream/screenshots/1.jpg" width="220"><br><sub>奶霜 · 墨绿岩灰</sub></td>
+    <td align="center"><img src="cream/screenshots/2.jpg" width="220"><br><sub>奶霜 · 冰川雾蓝</sub></td>
+    <td align="center"><img src="cream/banner.jpg" width="220"><br><sub>奶霜 · 横幅</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="cream/screenshots/3.jpg" width="220"><br><sub>奶霜 · 蜜桃暗色</sub></td>
+    <td align="center"><img src="cream/screenshots/4.jpg" width="220"><br><sub>奶霜 · 墨绿暗色</sub></td>
+    <td align="center"><img src="cream/screenshots/5.jpg" width="220"><br><sub>奶霜 · 冰蓝暗色</sub></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="cream_number/cover.jpg" width="220"><br><sub>奶霜数字行 · 蜜桃奶霜</sub></td>
+    <td align="center"><img src="cream_number/screenshots/1.jpg" width="220"><br><sub>奶霜数字行 · 墨绿岩灰</sub></td>
+    <td align="center"><img src="cream_number/screenshots/0.jpg" width="220"><br><sub>奶霜数字行 · 手机全屏</sub></td>
+    <td align="center"><img src="cream_number/banner.jpg" width="220"><br><sub>奶霜数字行 · 横幅</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="pixel_number/cover.jpg" width="220"><br><sub>像素街机数字行</sub></td>
+    <td align="center"><img src="pixel_number/screenshots/0.jpg" width="220"><br><sub>像素街机数字行 · 全屏</sub></td>
+    <td align="center"><img src="pixel_number/banner.jpg" width="220"><br><sub>像素街机数字行 · 横幅</sub></td>
+    <td align="center"><img src="porcelain_number/cover.jpg" width="220"><br><sub>瓷白数字行</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="porcelain_number/screenshots/0.jpg" width="220"><br><sub>瓷白数字行 · 全屏</sub></td>
+    <td align="center"><img src="porcelain_number/banner.jpg" width="220"><br><sub>瓷白数字行 · 横幅</sub></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 

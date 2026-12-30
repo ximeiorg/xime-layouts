@@ -47,8 +47,8 @@ color_schemes:
       angle: 90
     keyboard_bg_color: 0xF2F5FA
 
-    key_bg_color: 0xFFFFFF
-    key_bg_color_dark: 0x1B2432
+    key_bg_color: 0x01FFFFFF
+    key_bg_color_dark: 0x011B2432
     special_key_bg_color: 0xE3EAF3
     special_key_bg_color_dark: 0x2A3647
 
@@ -76,6 +76,8 @@ keyboard:
     spacing_y: 4.25
     background_image: "themes/frizon/key.9.png"
     background_image_dark: "themes/frizon/key_dark.9.png"
+    background_image_special: "themes/frizon/key_special.9.png"
+    background_image_special_dark: "themes/frizon/key_special_dark.9.png"
 
   shadow:
     enabled: true
@@ -91,38 +93,50 @@ keyboard:
   # 只强调 ?123 与回车：电光蓝键 + 白字
   qwerty:
     keys:
-      mode_change: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
-      enter: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      comma: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      space: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      earth: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      mode_change: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      enter: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
   qwerty_en:
     keys:
-      mode_change: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
-      enter: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      comma: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      space: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      earth: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      mode_change: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      enter: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
   qwerty_tablet:
     keys:
-      mode_change: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
-      enter: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      comma: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      space: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      earth: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      mode_change: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      enter: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
   qwerty_en_tablet:
     keys:
-      mode_change: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
-      enter: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      comma: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      space: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      earth: { background_image: "themes/frizon/key.9.png", background_image_dark: "themes/frizon/key_dark.9.png" }
+      mode_change: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      enter: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
   number:
     keys:
-      enter: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      enter: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
   common_symbols:
     keys:
-      enter: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      enter: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
   t9:
     keys:
-      enter: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      enter: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
   stroke:
     keys:
-      enter: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      enter: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
   handwriting:
     keys:
-      enter: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      enter: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
   number_tablet:
     keys:
-      enter: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      enter: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
   common_symbols_tablet:
     keys:
-      enter: { background: 0x2563EB, background_dark: 0x1D4ED8, text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }
+      enter: { background: 0x012563EB, background_dark: 0x011D4ED8, background_image: "themes/frizon/key_accent.9.png", background_image_dark: "themes/frizon/key_accent_dark.9.png", text_color: 0xF8FAFC, text_color_dark: 0xF0F7FF }

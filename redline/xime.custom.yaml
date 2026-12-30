@@ -1,0 +1,128 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# 红线终端（GRID // A-17 · 工业诊断终端）主题布局
+#
+# 安装：保存为 Xime 用户目录的 rime/xime.custom.yaml，并将同级 themes/ 一并放入 rime/，
+#       然后重新部署 / 重启输入法。
+#
+# 说明：
+#   · 灵感来自工业诊断 / UEFI 启动界面：白纸网格面板 + 信号红竖列 + 黑色终端条。
+#   · 键帽全部由九宫格图片提供（整图不透明）：
+#       - 亮色：米白键面 + 黑边 + 红线角标；功能键红底白标；
+#       - 暗色：黑键面 + 白边 + 红线角标；功能键红底白标；
+#       纯色底显式置透明（不能删除，否则回退系统默认）。
+#   · 键盘底板：themes/redline/bg.png（白纸网格） / bg_dark.png（黑色终端网格）。
+#   · 候选栏：黑底白字 + 红色选中；logo 为红色斜杠 + 白字 A-17 技术标识。
+#   · 仅改配色与外观，不改键位与手势。
+# ═══════════════════════════════════════════════════════════════════════════
+
+metadata:
+  app_name: Xime
+  app_version: ">=3.8.0"
+  platform: android
+  config_version: 1
+  generator: "Xime Config Generator"
+  modified_time: "2026-12-30"
+
+style:
+  color_scheme:
+    light: redline
+    dark: redline
+  dark_mode: 2 # 0=浅色 1=深色 2=跟随系统
+
+candidate_bar_icons:
+  logo: "themes/redline/logo.svg"
+  logo_dark: "themes/redline/logo_dark.svg"
+  logo_background: false
+  toolbar_icon_tint: true
+  toolbar_icons:
+    emoji: "themes/redline/toolbar_icons/emoji.svg"
+    clipboard: "themes/redline/toolbar_icons/clipboard.svg"
+    schema: "themes/redline/toolbar_icons/schema.svg"
+    switches: "themes/redline/toolbar_icons/switches.svg"
+    quick_phrase: "themes/redline/toolbar_icons/quick_phrase.svg"
+    symbol: "themes/redline/toolbar_icons/symbol.svg"
+    float: "themes/redline/toolbar_icons/float.svg"
+    select_all: "themes/redline/toolbar_icons/select_all.svg"
+    undo: "themes/redline/toolbar_icons/undo.svg"
+    redo: "themes/redline/toolbar_icons/redo.svg"
+    copy: "themes/redline/toolbar_icons/copy.svg"
+    paste: "themes/redline/toolbar_icons/paste.svg"
+    home: "themes/redline/toolbar_icons/home.svg"
+    end: "themes/redline/toolbar_icons/end.svg"
+    handwriting_lookup: "themes/redline/toolbar_icons/handwriting_lookup.svg"
+    edit: "themes/redline/toolbar_icons/edit.svg"
+    voice: "themes/redline/toolbar_icons/voice.svg"
+    hide_keyboard: "themes/redline/toolbar_icons/hide_keyboard.svg"
+
+color_schemes:
+  redline:
+    name: "红线终端"
+    primary_color: 0xE1121A
+
+    keyboard_background:
+      type: image
+      src: themes/redline/bg.png
+      src_dark: themes/redline/bg_dark.png
+      fit: cover
+    keyboard_bg_color: 0xF1F1EC
+
+    # 键帽图整图不透明；纯色底显式近透明（不能用 0x00000000：<0xFFFFFF 会被按不透明纯黑解析，
+    # 菜单栏等复用 keyBgColor 的界面会变纯黑；也不能删除，否则回退系统默认）
+    key_bg_color: 0x01000000
+    key_bg_color_dark: 0x01000000
+    # 功能键红底白标：此色同时用于图标/文字对比度与滑动气泡
+    special_key_bg_color: 0xE1121A
+    special_key_bg_color_dark: 0xE1121A
+
+    key_text_color: 0x0B0C0E
+    key_text_color_dark: 0xF2F2ED
+
+    candidate_bar_bg_color: 0x060607
+    candidate_bar_bg_color_dark: 0x060607
+    candidate_text_color: 0xF2F2ED
+    candidate_text_color_dark: 0xF2F2ED
+    candidate_selected_text_color: 0xFF413B
+    candidate_selected_text_color_dark: 0xFF413B
+    candidate_selected_bg_color: 0x40E1121A
+    candidate_selected_bg_color_dark: 0x40E1121A
+
+keyboard:
+  background:
+    alpha: 100
+    alpha_dark: 100
+    corner_radius: 2
+
+  key:
+    corner_radius: 2
+    alpha: 100
+    rim: 0
+    spacing_x: 3
+    spacing_y: 5
+    background_image: "themes/redline/key.9.png"
+    background_image_dark: "themes/redline/key_dark.9.png"
+    background_image_special: "themes/redline/key_special.9.png"
+    background_image_special_dark: "themes/redline/key_special_dark.9.png"
+
+  shadow:
+    # 键帽为不透明整图，不再叠加纯色投影块
+    enabled: false
+    elevation: 2
+    shape_radius: 2
+
+  # 空格与逗号落在红色功能键键帽图上：显式用浅色文字保证对比度
+  qwerty:
+    keys:
+      comma: { text_color: 0xF2F2ED, text_color_dark: 0xF2F2ED }
+      space: { text_color: 0xF2F2ED, text_color_dark: 0xF2F2ED }
+  qwerty_en:
+    keys:
+      comma: { text_color: 0xF2F2ED, text_color_dark: 0xF2F2ED }
+      space: { text_color: 0xF2F2ED, text_color_dark: 0xF2F2ED }
+  qwerty_tablet:
+    keys:
+      comma: { text_color: 0xF2F2ED, text_color_dark: 0xF2F2ED }
+      space: { text_color: 0xF2F2ED, text_color_dark: 0xF2F2ED }
+  qwerty_en_tablet:
+    keys:
+      comma: { text_color: 0xF2F2ED, text_color_dark: 0xF2F2ED }
+      space: { text_color: 0xF2F2ED, text_color_dark: 0xF2F2ED }
