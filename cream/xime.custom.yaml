@@ -155,7 +155,7 @@ keyboard:
   background:
     alpha: 100
     alpha_dark: 100
-    corner_radius: 22
+    corner_radius: 0
 
   key:
     corner_radius: 8
